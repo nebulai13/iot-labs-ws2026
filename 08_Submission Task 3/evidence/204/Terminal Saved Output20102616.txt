@@ -1,0 +1,39 @@
+Last login: Tue Oct 20 13:35:30 on ttys031
+qw13@Yaras-MacBook-Pro-6 Desktop % python3 - <<'EOF'
+import socket, os
+s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); s.settimeout(5)
+pkt = bytes([2]) + os.urandom(2) + bytes([2]) + bytes.fromhex("ACA704FFFE2B70C4")   # Semtech PULL_DATA
+s.sendto(pkt, ("eu1.cloud.thethings.network", 1700))
+try:    print("REPLY:", s.recvfrom(64)[0].hex())     # expect 02xxxx04 = PULL_ACK
+except socket.timeout: print("NO REPLY -> UDP 1700 blocked on this network")
+EOF
+REPLY: 0244b604
+qw13@Yaras-MacBook-Pro-6 Desktop % pkill screen                                                                                     
+qw13@Yaras-MacBook-Pro-6 Desktop % screen -ls
+There are screens on:
+	85463.ttys030.Yaras-MacBook-Pro-6	(Attached)
+	85477.ttys030.Yaras-MacBook-Pro-6	(Attached)
+2 Sockets in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 Desktop % screen -ls
+qw13@Yaras-MacBook-Pro-6 Desktop % kill 85463
+qw13@Yaras-MacBook-Pro-6 Desktop % pkill screen                                                                                     
+qw13@Yaras-MacBook-Pro-6 Desktop % screen -ls  
+There are screens on:
+	86302.ttys030.Yaras-MacBook-Pro-6	(Attached)
+	86225.ttys030.Yaras-MacBook-Pro-6	(Attached)
+2 Sockets in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 Desktop % pkill screen
+qw13@Yaras-MacBook-Pro-6 Desktop % 
+
+
+
+
+
+
+
+
+
+
+

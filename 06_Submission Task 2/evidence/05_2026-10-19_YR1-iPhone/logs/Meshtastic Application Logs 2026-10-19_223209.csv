@@ -1,0 +1,201 @@
+Process, Category, Level, Message, Timestamp
+Meshtastic, 🍏 Services, ℹ️ Info, 🛣 [App] Routed to settings, 19.10.2026 22:31
+Meshtastic, 🍏 Services, ℹ️ Info, 🛣 [App] Routed to settings, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Received routing from=0x42b705c id=0x71bae4ab portnum=5 payloadlen=2, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Packet History - insert: Using new slot @uptime 120.741s TRACE NEW, 19.10.2026 22:31
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] Alloc an err=5to=0x42b705cidFrom=0x7b867197id=0x71bae4ab, 19.10.2026 22:31
+Meshtastic, 🍏 Services, ℹ️ Info, 🛣 [App] Routed to nodes, 19.10.2026 22:31
+Meshtastic, 🚚 Transport, ℹ️ Info, 🕸️ MESH PACKET received for heartbeat response, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] updatePosition REMOTE node=0x42b705c time=1792440723 lat=481527363 lon=164703086, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Received position from=0x0 id=0x99b31caa portnum=3 payloadlen=31, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Packet History - insert: Using new slot @uptime 113.277s TRACE NEW, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 Tell client we have new packets 17, 19.10.2026 22:31
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] send - lora tx disabled: Region unset, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Packet History - insert: Reusing slot aged 7.341s TRACE MATCHED PACKET, 19.10.2026 22:31
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:31
+Meshtastic, 🕸️ Mesh, ℹ️ Info, 🕸️ Routing received for RequestID: 1242027028 Ack Status: Failed to deliver to mesh, 19.10.2026 22:31
+Meshtastic, 🚚 Transport, ℹ️ Info, 🕸️ MESH PACKET received for heartbeat response, 19.10.2026 22:31
+Meshtastic, 🚚 Transport, ℹ️ Info, 🕸️ MESH PACKET received for heartbeat response, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 Tell client we have new packets 16, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Received routing from=0x42b705c id=0xa7bce0a9 portnum=5 payloadlen=2, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Packet History - insert: Using new slot @uptime 112.726s TRACE NEW, 19.10.2026 22:31
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] Alloc an err=5to=0x42b705cidFrom=0x4a07d414id=0xa7bce0a9, 19.10.2026 22:31
+Meshtastic, 🍏 Services, ℹ️ Info, 🛣 [App] Routed to nodes, 19.10.2026 22:31
+Meshtastic, 🍏 Services, ℹ️ Info, 🛣 [App] Routed to messages, 19.10.2026 22:31
+Meshtastic, 🍏 Services, ℹ️ Info, 🛣 [App] Routed to settings, 19.10.2026 22:31
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] send - lora tx disabled: Region unset, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Packet History - insert: Reusing slot aged 6.938s TRACE MATCHED PACKET, 19.10.2026 22:31
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] send - lora tx disabled: Region unset, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Packet History - insert: Reusing slot aged 7.383s TRACE MATCHED PACKET, 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 📖 [App] All unread messages marked as read., 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 Tell client we have new packets 15, 19.10.2026 22:31
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [NimbleBluetooth] send - lora tx disabled: Region unset, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [NimbleBluetooth] External Notification Module Disabled or muted, 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 📖 [App] All unread messages marked as read., 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [NimbleBluetooth] Received text msg from=0x0 id=0x7b867197 msg=Tedt, 19.10.2026 22:31
+Meshtastic, 🕸️ Mesh, ℹ️ Info, 💬 Sent message 2072408471 from !042b705c to !00000000, 19.10.2026 22:31
+Meshtastic, 🚚 Transport, ℹ️ Info, 📻 Sent message 2072408471 from !042b705c to !00000000, 19.10.2026 22:31
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 29B (limit 512B) type=withResponse, 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 📖 [App] All unread messages marked as read., 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 💾 Saved a new sent message from !042b705c to !00000000, 19.10.2026 22:31
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] send - lora tx disabled: Region unset, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [Router] Packet History - insert: Reusing slot aged 6.937s TRACE MATCHED PACKET, 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 📖 [App] All unread messages marked as read., 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 Tell client we have new packets 14, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [NimbleBluetooth] External Notification Module Disabled or muted, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [NimbleBluetooth] Received text msg from=0x0 id=0x4a07d414 msg=Test, 19.10.2026 22:31
+Meshtastic, 🕸️ Mesh, ℹ️ Info, 💬 Sent message 1242027028 from !042b705c to !00000000, 19.10.2026 22:31
+Meshtastic, 🚚 Transport, ℹ️ Info, 📻 Sent message 1242027028 from !042b705c to !00000000, 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 📖 [App] All unread messages marked as read., 19.10.2026 22:31
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 📖 [App] All unread messages marked as read., 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 💾 Saved a new sent message from !042b705c to !00000000, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 Tell client we have new packets 13, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send packet to phone, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: soil_temperature=0.000000 soil_moisture=0, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: radiation=0.000000µR/h, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: wind speed=0.000000m/s direction=0 degrees weight=0.000000kg, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: voltage=0.000000 IAQ=0 distance=0.000000 lux=0.000000, 19.10.2026 22:31
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: barometric_pressure=0.000000 current=0.000000 gas_resistance=0.000000 relative_humidity=38.864517 temperature=21.294403, 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 📖 [App] All unread messages marked as read., 19.10.2026 22:31
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:31
+Meshtastic, 🗄️ Data, ℹ️ Info, 📖 [App] All unread messages marked as read., 19.10.2026 22:31
+Meshtastic, 🍏 Services, ℹ️ Info, 🛣 [App] Routed to messages, 19.10.2026 22:30
+Meshtastic, 🗄️ Data, ℹ️ Info, 📖 [App] All unread messages marked as read., 19.10.2026 22:30
+Meshtastic, 🍏 Services, ℹ️ Info, 🛣 [App] Routed to messages, 19.10.2026 22:30
+Meshtastic, 🚚 Transport, ℹ️ Info, 🛜 [BLE] App is active, restarting RSSI reports., 19.10.2026 22:30
+Meshtastic, 🚚 Transport, ℹ️ Info, [AccessoryManager] informing previously active connection that we are active again, 19.10.2026 22:30
+Meshtastic, 🍏 Services, ℹ️ Info, 🎬 [App] Scene is active, 19.10.2026 22:30
+Meshtastic, 🍏 Services, ℹ️ Info, 🎬 [App] Scene is inactive, 19.10.2026 22:30
+Meshtastic, 🍏 Services, ℹ️ Info, 💾 [App] Saved SwiftData context when the app went to the background., 19.10.2026 22:30
+Meshtastic, 🚚 Transport, ℹ️ Info, 🛜 [BLE] App is entering the background, suspending RSSI reports., 19.10.2026 22:30
+Meshtastic, 🚚 Transport, ℹ️ Info, [AccessoryManager] informing active connection that we are entering the background, 19.10.2026 22:30
+Meshtastic, 🍏 Services, ℹ️ Info, 🎬 [App] Scene is in the background, 19.10.2026 22:30
+Meshtastic, 🍏 Services, ℹ️ Info, 🎬 [App] Scene is inactive, 19.10.2026 22:30
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] Give up on GPS probe and set to 9600, 19.10.2026 22:30
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 9600), 19.10.2026 22:30
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 57600), 19.10.2026 22:30
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:30
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 4800), 19.10.2026 22:30
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 38400), 19.10.2026 22:30
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 115200), 19.10.2026 22:30
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 9600), 19.10.2026 22:30
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 38400), 19.10.2026 22:30
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Discovery event stream has been canecelled., 19.10.2026 22:30
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 33B (limit 512B) type=withResponse, 19.10.2026 22:30
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 4B (limit 512B) type=withResponse, 19.10.2026 22:29
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 115200), 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 8B (limit 512B) type=withResponse, 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 4B (limit 512B) type=withResponse, 19.10.2026 22:29
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 9600), 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 8B (limit 512B) type=withResponse, 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Notify state error for FROMRADIO: Error Domain=CBATTErrorDomain Code=6 "The request is not supported." UserInfo={NSLocalizedDescription=The request is not supported.}, 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write limits — withResponse: 512B, withoutResponse: 252B, 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLETransport] Disconnected with CBError code: 7 - The specified device has disconnected from us., 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLETransport] Error while disconnecting peripheral: YR1_705c: Error Domain=CBErrorDomain Code=7 "The specified device has disconnected from us." UserInfo={NSLocalizedDescription=The specified device has disconnected from us.}, 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 43B (limit 512B) type=withResponse, 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, Invalid Configuration, 💥 Fault, Picker: the selection "0" is invalid and does not have an associated tag, this will give undefined results., 19.10.2026 22:29
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:28
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:28
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:27
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:27
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:26
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:26
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:25
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 64B (limit 512B) type=withResponse, 19.10.2026 22:25
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:25
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] radio out of buffers for a 49B write; retry 1, 19.10.2026 22:25
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Did write for TORADIO with error Error Domain=CBATTErrorDomain Code=17 "Resources are insufficient." UserInfo={NSLocalizedDescription=Resources are insufficient.}, 19.10.2026 22:25
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] Alloc an err=5to=0x42b705cidFrom=0x45b5cec5id=0xbc21a1c4, 19.10.2026 22:25
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:25
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] send - lora tx disabled: Region unset, 19.10.2026 22:25
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] send - lora tx disabled: Region unset, 19.10.2026 22:25
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [NimbleBluetooth] send - lora tx disabled: Region unset, 19.10.2026 22:24
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 53B (limit 512B) type=withResponse, 19.10.2026 22:24
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:24
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:24
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] Alloc an err=5to=0x42b705cidFrom=0x89d7b051id=0x3e10dc3, 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] send - lora tx disabled: Region unset, 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] Give up on GPS probe and set to 9600, 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 9600), 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [Router] send - lora tx disabled: Region unset, 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 57600), 19.10.2026 22:23
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 49B (limit 512B) type=withResponse, 19.10.2026 22:23
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 26B (limit 512B) type=withResponse, 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 4800), 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 38400), 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 115200), 19.10.2026 22:23
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 9600), 19.10.2026 22:22
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 38400), 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Discovery event stream has been canecelled., 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 33B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 4B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 115200), 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 7B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 4B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 📟 Radio, 🚨 Error, ⚠️ [GPS] No GNSS Module (baudrate 9600), 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 8B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Notify state error for FROMRADIO: Error Domain=CBATTErrorDomain Code=6 "The request is not supported." UserInfo={NSLocalizedDescription=The request is not supported.}, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write limits — withResponse: 512B, withoutResponse: 252B, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, [AccessoryManager] wantConfig after channel set did not complete; device is likely rebooting: The operation couldn’t be completed. (Swift.CancellationError error 1.), 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLETransport] Disconnected with CBError code: 7 - The specified device has disconnected from us., 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLETransport] Error while disconnecting peripheral: YR1_705c: Error Domain=CBErrorDomain Code=7 "The specified device has disconnected from us." UserInfo={NSLocalizedDescription=The specified device has disconnected from us.}, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 4B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 45B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 32B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 32B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 32B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 32B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 32B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 32B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 32B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 76B (limit 512B) type=withResponse, 19.10.2026 22:22
+Meshtastic, PromiseDeduper, ⚠️ Notice, Creating new Promise for key: <private>, 19.10.2026 22:18
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 8B (limit 512B) type=withResponse, 19.10.2026 22:18
+Meshtastic, 📟 Radio, 🚨 Error, 💥 [RadioIf] Ignore received packet due to error=-7 (maybe id=0xe7a304f4 fr=0x042b705c to=0x6fffffff flags=0x62 rxSNR=-21 rxRSSI=-121 nextHop=0x0 relay=0x1e), 19.10.2026 22:15
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 22:15
+Meshtastic, 📟 Radio, 🚨 Error, 💥 [RadioIf] Ignore received packet due to error=-7 (maybe id=0x0f5f021e fr=0x30c3a5d2 to=0xfff9ffff flags=0xe7 rxSNR=-21.25 rxRSSI=-121 nextHop=0x8 relay=0x9e), 19.10.2026 22:14
+Meshtastic, Invalid Configuration, 💥 Fault, Update NavigationRequestObserver tried to update multiple times per frame., 19.10.2026 22:12
+Meshtastic, 📟 Radio, 🚨 Error, 💥 [RadioIf] Ignore received packet due to error=-7 (maybe id=0x7416b192 fr=0x042b705c to=0x042b70c4 flags=0x49 rxSNR=-21.5 rxRSSI=-121 nextHop=0x20 relay=0x1e), 19.10.2026 22:09
+Meshtastic, 📟 Radio, 🚨 Error, 💥 [RadioIf] Ignore received packet due to error=-7 (maybe id=0xa90a4b79 fr=0x042b705c to=0xffffffff flags=0x62 rxSNR=-20.25 rxRSSI=-119 nextHop=0x0 relay=0x1e), 19.10.2026 22:08
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 57B (limit 512B) type=withResponse, 19.10.2026 22:08
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 95B (limit 512B) type=withResponse, 19.10.2026 22:08
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 96B (limit 512B) type=withResponse, 19.10.2026 22:08
+Meshtastic, Invalid Configuration, 💥 Fault, Update NavigationRequestObserver tried to update multiple times per frame., 19.10.2026 22:07
+Meshtastic, 🍏 Services, 🚨 Error, Unable to get position data from device GPS to send to node, 19.10.2026 21:45
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Connection state successfully restored in the background., 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Discovery event stream has been canecelled., 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 33B (limit 512B) type=withResponse, 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 4B (limit 512B) type=withResponse, 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 8B (limit 512B) type=withResponse, 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Notify state error for FROMRADIO: Error Domain=CBATTErrorDomain Code=6 "The request is not supported." UserInfo={NSLocalizedDescription=The request is not supported.}, 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write limits — withResponse: 512B, withoutResponse: 252B, 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Peripheral Connection found and state is connected setting this connection as the activeConnection., 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Found peripheral to restore: YR1_705c ID: D42EC209-B716-8629-B6DF-6D914173441C State: connected., 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] State has transitioned to: poweredOn, 19.10.2026 21:44
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Will Restore State was called. Attempting to restore connection., 19.10.2026 21:44

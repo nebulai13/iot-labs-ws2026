@@ -1,0 +1,39 @@
+Last login: Tue Oct 20 13:12:55 on ttys025
+qw13@Yaras-MacBook-Pro-6 ~ % ls /dev/cu.usbmodem1101 
+/dev/cu.usbmodem1101
+qw13@Yaras-MacBook-Pro-6 ~ % screen /dev/cu.usbmodem1101 115200
+[screen is terminating]
+qw13@Yaras-MacBook-Pro-6 ~ % ls /dev/cu.usbmodem1101           
+/dev/cu.usbmodem1101
+qw13@Yaras-MacBook-Pro-6 ~ % ls -l screen                      
+ls: screen: No such file or directory
+qw13@Yaras-MacBook-Pro-6 ~ %                                                                           
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

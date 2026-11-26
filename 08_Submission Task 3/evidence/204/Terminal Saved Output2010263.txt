@@ -1,0 +1,111 @@
+Last login: Tue Oct 20 13:09:59 on ttys025
+qw13@Yaras-MacBook-Pro-6 ~ % pipx install comtool
+installing comtool...
+Collecting comtool
+  Downloading comtool-3.4.1.tar.gz (830 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 830.2/830.2 kB 4.9 MB/s  0:00:00
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Collecting pyqt5>=5 (from comtool)
+  Downloading PyQt5-5.15.11-cp38-abi3-macosx_11_0_arm64.whl.metadata (2.1 kB)
+Collecting pyserial>=3.4 (from comtool)
+  Using cached pyserial-3.5-py2.py3-none-any.whl.metadata (1.6 kB)
+Collecting requests (from comtool)
+  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting Babel (from comtool)
+  Using cached babel-2.18.0-py3-none-any.whl.metadata (2.2 kB)
+Collecting qtawesome>=1.1.1 (from comtool)
+  Downloading qtawesome-1.4.2-py3-none-any.whl.metadata (11 kB)
+Collecting paramiko (from comtool)
+  Downloading paramiko-5.1.0-py3-none-any.whl.metadata (3.8 kB)
+Collecting pyte (from comtool)
+  Downloading pyte-0.8.2-py3-none-any.whl.metadata (3.0 kB)
+Collecting pyperclip (from comtool)
+  Downloading pyperclip-1.11.0-py3-none-any.whl.metadata (2.4 kB)
+Collecting coloredlogs (from comtool)
+  Downloading coloredlogs-15.0.1-py2.py3-none-any.whl.metadata (12 kB)
+Collecting pyqtgraph (from comtool)
+  Downloading pyqtgraph-0.14.0-py3-none-any.whl.metadata (1.5 kB)
+Collecting PyQt5-sip<13,>=12.15 (from pyqt5>=5->comtool)
+  Downloading pyqt5_sip-12.20.0-cp314-cp314-macosx_10_15_universal2.whl.metadata (495 bytes)
+Collecting PyQt5-Qt5<5.16.0,>=5.15.2 (from pyqt5>=5->comtool)
+  Downloading pyqt5_qt5-5.15.19-py3-none-macosx_11_0_arm64.whl.metadata (536 bytes)
+Collecting qtpy (from qtawesome>=1.1.1->comtool)
+  Downloading QtPy-2.4.3-py3-none-any.whl.metadata (12 kB)
+Collecting humanfriendly>=9.1 (from coloredlogs->comtool)
+  Downloading humanfriendly-10.0-py2.py3-none-any.whl.metadata (9.2 kB)
+Collecting bcrypt>=3.2 (from paramiko->comtool)
+  Downloading bcrypt-5.0.0-cp39-abi3-macosx_10_12_universal2.whl.metadata (10 kB)
+Collecting cryptography>=3.3 (from paramiko->comtool)
+  Using cached cryptography-50.0.2-cp311-abi3-macosx_11_0_arm64.whl.metadata (4.4 kB)
+Collecting invoke>=2.0 (from paramiko->comtool)
+  Downloading invoke-3.0.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting pynacl>=1.5 (from paramiko->comtool)
+  Downloading pynacl-1.6.2-cp38-abi3-macosx_10_10_universal2.whl.metadata (10.0 kB)
+Collecting cffi>=2.0.0 (from cryptography>=3.3->paramiko->comtool)
+  Using cached cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl.metadata (2.5 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=3.3->paramiko->comtool)
+  Using cached pycparser-3.11-py3-none-any.whl.metadata (8.2 kB)
+Collecting numpy>=1.25.0 (from pyqtgraph->comtool)
+  Downloading numpy-2.5.4-cp314-cp314-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Collecting colorama (from pyqtgraph->comtool)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting wcwidth (from pyte->comtool)
+  Using cached wcwidth-0.9.2-cp310-abi3-macosx_11_0_arm64.whl.metadata (23 kB)
+Collecting packaging (from qtpy->qtawesome>=1.1.1->comtool)
+  Using cached packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting charset_normalizer<4,>=2 (from requests->comtool)
+  Using cached charset_normalizer-3.5.2-cp314-cp314-macosx_10_15_universal2.whl.metadata (46 kB)
+Collecting idna<4,>=2.5 (from requests->comtool)
+  Using cached idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->comtool)
+  Using cached urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests->comtool)
+  Downloading certifi-2026.10.19-py3-none-any.whl.metadata (2.5 kB)
+Downloading PyQt5-5.15.11-cp38-abi3-macosx_11_0_arm64.whl (6.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 12.2 MB/s  0:00:00
+Downloading pyqt5_qt5-5.15.19-py3-none-macosx_11_0_arm64.whl (36.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 36.8/36.8 MB 23.8 MB/s  0:00:01
+Downloading pyqt5_sip-12.20.0-cp314-cp314-macosx_10_15_universal2.whl (125 kB)
+Using cached pyserial-3.5-py2.py3-none-any.whl (90 kB)
+Downloading qtawesome-1.4.2-py3-none-any.whl (2.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.6/2.6 MB 55.0 MB/s  0:00:00
+Using cached babel-2.18.0-py3-none-any.whl (10.2 MB)
+Downloading coloredlogs-15.0.1-py2.py3-none-any.whl (46 kB)
+Downloading humanfriendly-10.0-py2.py3-none-any.whl (86 kB)
+Downloading paramiko-5.1.0-py3-none-any.whl (211 kB)
+Downloading bcrypt-5.0.0-cp39-abi3-macosx_10_12_universal2.whl (495 kB)
+Using cached cryptography-50.0.2-cp311-abi3-macosx_11_0_arm64.whl (3.9 MB)
+Using cached cffi-2.1.1-cp314-cp314-macosx_11_0_arm64.whl (184 kB)
+Downloading invoke-3.0.3-py3-none-any.whl (160 kB)
+Downloading pynacl-1.6.2-cp38-abi3-macosx_10_10_universal2.whl (388 kB)
+Using cached pycparser-3.11-py3-none-any.whl (51 kB)
+Downloading pyperclip-1.11.0-py3-none-any.whl (11 kB)
+Downloading pyqtgraph-0.14.0-py3-none-any.whl (1.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 28.2 MB/s  0:00:00
+Downloading numpy-2.5.4-cp314-cp314-macosx_14_0_arm64.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 46.9 MB/s  0:00:00
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading pyte-0.8.2-py3-none-any.whl (31 kB)
+Downloading QtPy-2.4.3-py3-none-any.whl (95 kB)
+Using cached packaging-26.3-py3-none-any.whl (129 kB)
+Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Using cached charset_normalizer-3.5.2-cp314-cp314-macosx_10_15_universal2.whl (367 kB)
+Using cached idna-3.20-py3-none-any.whl (69 kB)
+Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading certifi-2026.10.19-py3-none-any.whl (136 kB)
+Using cached wcwidth-0.9.2-cp310-abi3-macosx_11_0_arm64.whl (609 kB)
+Building wheels for collected packages: comtool
+  Building wheel for comtool (pyproject.toml) ... done
+  Created wheel for comtool: filename=comtool-3.4.1-py3-none-any.whl size=867725 sha256=eac4a750d3a3ff9453081f3666d73804b4a5565b3b8e6414176722c28ab6ab31
+  Stored in directory: /Users/qw13/Library/Caches/pip/wheels/a2/f6/9b/cfb1471150ef54c1d331869631e4acdd3d7e7e00ae109911db
+Successfully built comtool
+Installing collected packages: pyserial, PyQt5-Qt5, pyperclip, wcwidth, urllib3, PyQt5-sip, pycparser, packaging, numpy, invoke, idna, humanfriendly, colorama, charset_normalizer, certifi, bcrypt, Babel, requests, qtpy, pyte, pyqtgraph, pyqt5, coloredlogs, cffi, qtawesome, pynacl, cryptography, paramiko, comtool
+Successfully installed Babel-2.18.0 PyQt5-Qt5-5.15.19 PyQt5-sip-12.20.0 bcrypt-5.0.0 certifi-2026.10.19 cffi-2.1.1 charset_normalizer-3.5.2 colorama-0.4.6 coloredlogs-15.0.1 comtool-3.4.1 cryptography-50.0.2 humanfriendly-10.0 idna-3.20 invoke-3.0.3 numpy-2.5.4 packaging-26.3 paramiko-5.1.0 pycparser-3.11 pynacl-1.6.2 pyperclip-1.11.0 pyqt5-5.15.11 pyqtgraph-0.14.0 pyserial-3.5 pyte-0.8.2 qtawesome-1.4.2 qtpy-2.4.3 requests-2.34.2 urllib3-2.8.0 wcwidth-0.9.2
+  installed package comtool 3.4.1, installed using Python 3.14.7
+  These apps are now available
+    - comtool
+    - comtool-i18n
+done! ✨ 🌟 ✨
+qw13@Yaras-MacBook-Pro-6 ~ %                                                                               

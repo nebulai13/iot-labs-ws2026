@@ -1,0 +1,58 @@
+
+===== App Logcat =====
+--------- beginning of main
+10-07 12:43:02.772 I/        (21234): Starting MeshService (trigger=UserInterface, appInForeground=true)
+10-07 12:43:02.806 I/        (21234): Acquired partial wake lock for mesh service
+10-07 12:43:02.806 I/        (21234): MeshService: selected device ready (...:C5), staying foreground
+10-07 12:43:02.806 I/        (21234): [FW_CHECK] Firmware version comparison - device: DeviceVersion(asString=2.7.26.54e0d8d) (raw: 2.7.26.54e0d8d), status: OK, absoluteMin: DeviceVersion(asString=2.3.15), min: DeviceVersion(asString=2.5.14)
+10-07 12:43:02.806 I/        (21234): [FW_CHECK] Firmware version OK - device: DeviceVersion(asString=2.7.26.54e0d8d) meets requirements
+10-07 12:43:03.057 I/ImeTracker(21234): com.geeksville.mesh:ee8ff5ad: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-07 12:43:03.120 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 19MB AllocSpace bytes, 10(220KB) LOS objects, 47% free, 26MB/50MB, paused 1.460ms,5.674ms total 84.654ms
+10-07 12:43:08.651 I/ImeTracker(21234): com.geeksville.mesh:bec6379c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-07 12:43:08.788 I/CXCP    (21234): Unavailable camera 1 detected
+10-07 12:43:08.788 I/TctCameraHelper(21234): Idlistlength:2
+10-07 12:43:08.788 I/TctCameraHelper(21234): getCameraIdList CameraIdList[0]=0
+10-07 12:43:08.814 I/TctCameraHelper(21234): getCameraIdList  tmpCameraIdList[0]=0
+10-07 12:43:08.814 I/TctCameraHelper(21234): getCameraIdList CameraIdList[1]=1
+10-07 12:43:08.818 I/TctCameraHelper(21234): getCameraIdList  tmpCameraIdList[1]=1
+10-07 12:43:08.818 I/TctCameraHelper(21234): getCameraIdList  FinalCameraIdList[0]=0
+10-07 12:43:08.818 I/TctCameraHelper(21234): getCameraIdList  FinalCameraIdList[1]=1
+10-07 12:43:08.818 I/CXCP    (21234): Loaded CameraIdList [CameraId-0, CameraId-1]
+10-07 12:43:11.425 W/        (21234): FirmwareReleaseRepository: network refresh failed
+10-07 12:43:16.134 I/        (21234): Requesting UserInfo for '69955676'
+10-07 12:43:16.601 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 16MB AllocSpace bytes, 0(0B) LOS objects, 30% free, 34MB/50MB, paused 411us,6.399ms total 52.870ms
+10-07 12:43:17.357 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 14MB AllocSpace bytes, 0(0B) LOS objects, 23% free, 38MB/50MB, paused 561us,5.480ms total 64.149ms
+10-07 12:43:19.935 I/geeksville.mesh(21234): Background concurrent mark compact GC freed 29MB AllocSpace bytes, 18(404KB) LOS objects, 49% free, 24MB/48MB, paused 1.586ms,5.220ms total 114.500ms
+10-07 12:43:25.514 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 25MB AllocSpace bytes, 0(0B) LOS objects, 50% free, 23MB/47MB, paused 605us,5.718ms total 53.840ms
+10-07 12:43:25.678 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 21MB AllocSpace bytes, 0(0B) LOS objects, 51% free, 22MB/46MB, paused 406us,5.959ms total 49.577ms
+10-07 12:43:25.886 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 26MB AllocSpace bytes, 0(0B) LOS objects, 43% free, 26MB/46MB, paused 518us,6.540ms total 55.094ms
+10-07 12:43:26.445 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 21MB AllocSpace bytes, 0(0B) LOS objects, 45% free, 25MB/46MB, paused 531us,5.502ms total 53.036ms
+10-07 12:43:31.591 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 17MB AllocSpace bytes, 0(0B) LOS objects, 51% free, 22MB/46MB, paused 326us,6.735ms total 50.280ms
+10-07 12:43:38.596 I/        (21234): Requesting UserInfo for '69955676'
+10-07 12:43:38.833 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 25MB AllocSpace bytes, 0(0B) LOS objects, 39% free, 27MB/46MB, paused 530us,5.627ms total 62.872ms
+10-07 12:43:38.945 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 16MB AllocSpace bytes, 0(0B) LOS objects, 38% free, 28MB/46MB, paused 686us,5.699ms total 54.221ms
+10-07 12:43:39.080 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 16MB AllocSpace bytes, 0(0B) LOS objects, 35% free, 29MB/46MB, paused 642us,5.434ms total 57.748ms
+10-07 12:43:39.892 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 14MB AllocSpace bytes, 0(0B) LOS objects, 20% free, 36MB/46MB, paused 684us,5.010ms total 86.143ms
+10-07 12:43:39.974 I/geeksville.mesh(21234): Background concurrent mark compact GC freed 17MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 19MB/39MB, paused 387us,5.144ms total 81.566ms
+10-07 12:43:55.669 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 20MB AllocSpace bytes, 0(0B) LOS objects, 35% free, 25MB/39MB, paused 540us,5.383ms total 46.247ms
+10-07 12:43:55.787 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 14MB AllocSpace bytes, 0(0B) LOS objects, 35% free, 25MB/39MB, paused 579us,5.377ms total 53.787ms
+10-07 12:43:57.392 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 12MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 19MB/39MB, paused 364us,5.614ms total 40.290ms
+10-07 12:44:03.669 W/WindowOnBackDispatcher(21234): sendCancelIfRunning: isInProgress=false callback=androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@fcaa0eb
+10-07 12:44:03.784 I/        (21234): Stopping location requests
+10-07 12:44:03.784 I/        (21234): Stopping location requests
+10-07 12:44:03.794 I/        (21234): Starting location updates with [fused] intervalMs=30000 and minDistanceM=0.0
+10-07 12:44:06.801 I/ImeTracker(21234): com.geeksville.mesh:c9516a53: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-07 12:44:13.298 W/WindowOnBackDispatcher(21234): sendCancelIfRunning: isInProgress=false callback=androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@d2da5c0
+10-07 12:44:13.857 I/AutofillManager(21234): onInvisibleForAutofill(): expiringResponse
+10-07 12:44:17.193 I/        (21234): Starting MeshService (trigger=UserInterface, appInForeground=true)
+10-07 12:44:17.226 I/        (21234): MeshService: selected device ready (...:C5), staying foreground
+10-07 12:44:17.266 I/ImeTracker(21234): com.geeksville.mesh:c5b2efae: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-07 12:44:25.794 I/geeksville.mesh(21234): Background concurrent mark compact GC freed 13MB AllocSpace bytes, 0(0B) LOS objects, 48% free, 25MB/49MB, paused 1.338ms,4.178ms total 103.459ms
+10-07 12:44:26.551 W/        (21234): FirmwareReleaseRepository: network refresh failed
+10-07 12:44:39.115 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 20MB AllocSpace bytes, 10(220KB) LOS objects, 49% free, 24MB/48MB, paused 516us,5.590ms total 58.409ms
+10-07 12:44:43.403 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 22MB AllocSpace bytes, 0(0B) LOS objects, 29% free, 34MB/48MB, paused 473us,5.244ms total 64.608ms
+10-07 12:44:43.570 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 13MB AllocSpace bytes, 0(0B) LOS objects, 30% free, 33MB/48MB, paused 430us,5.180ms total 49.742ms
+10-07 12:44:43.663 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 14MB AllocSpace bytes, 0(0B) LOS objects, 31% free, 33MB/48MB, paused 832us,5.461ms total 50.294ms
+10-07 12:44:43.748 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 14MB AllocSpace bytes, 0(0B) LOS objects, 31% free, 33MB/48MB, paused 453us,5.302ms total 46.793ms
+10-07 12:44:44.526 I/geeksville.mesh(21234): Background young concurrent mark compact GC freed 13MB AllocSpace bytes, 0(0B) LOS objects, 38% free, 29MB/48MB, paused 508us,5.444ms total 54.677ms
+

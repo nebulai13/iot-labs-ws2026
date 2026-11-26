@@ -1,0 +1,147 @@
+Last login: Tue Oct 20 13:18:48 on ttys027
+qw13@Yaras-MacBook-Pro-6 ~ % cat /dev/cu.usbmodem1101 | tee ~/Desktop/gateway.log
+cat: /dev/cu.usbmodem1101: Resource busy
+qw13@Yaras-MacBook-Pro-6 ~ % cat /dev/cu.usbmodem1101 | tee ~/Desktop/gateway.log
+cat: /dev/cu.usbmodem1101: Resource busy
+qw13@Yaras-MacBook-Pro-6 ~ % cat /dev/cu.usbmodem1101 | tee ~/Desktop/gateway.log                                             
+cat: /dev/cu.usbmodem1101: Resource busy
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls  
+There is a screen on:
+	74585.ttys027.Yaras-MacBook-Pro-6	(Attached)
+1 Socket in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % screen -X -S 74585 quit
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls             
+There is a screen on:
+	74945.ttys027.Yaras-MacBook-Pro-6	(Attached)
+1 Socket in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % kill 74585
+kill: kill 74585 failed: no such process
+qw13@Yaras-MacBook-Pro-6 ~ % screen -wipe 
+There is a screen on:
+	74945.ttys027.Yaras-MacBook-Pro-6	(Attached)
+1 Socket in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls                                                                                       
+There is a screen on:
+	75021.ttys027.Yaras-MacBook-Pro-6	(Detached)
+1 Socket in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % screen -X -S 75021 quit
+
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls
+No Sockets found in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls | awk '/Detached|Attached/{print $1}' | xargs -I{} screen -X -S {} quit
+qw13@Yaras-MacBook-Pro-6 ~ % screen -L -Logfile ~/Desktop/gateway.log /dev/cu.usbmodem1101 115200
+Use: screen [-opts] [cmd [args]]
+ or: screen -r [host.tty]
+
+Options:
+-a            Force all capabilities into each window's termcap.
+-A -[r|R]     Adapt all windows to the new display width & height.
+-c file       Read configuration file instead of '.screenrc'.
+-d (-r)       Detach the elsewhere running screen (and reattach here).
+-dmS name     Start as daemon: Screen session in detached mode.
+-D (-r)       Detach and logout remote (and reattach here).
+-D -RR        Do whatever is needed to get a screen session.
+-e xy         Change command characters.
+-f            Flow control on, -fn = off, -fa = auto.
+-h lines      Set the size of the scrollback history buffer.
+-i            Interrupt output sooner when flow control is on.
+-list         or -ls. Do nothing, just list our SockDir.
+-L            Turn on output logging.
+-m            ignore $STY variable, do create a new screen session.
+-O            Choose optimal output rather than exact vt100 emulation.
+-p window     Preselect the named window if it exists.
+-q            Quiet startup. Exits with non-zero return code if unsuccessful.
+-r            Reattach to a detached screen process.
+-R            Reattach if possible, otherwise start a new session.
+-s shell      Shell to execute rather than $SHELL.
+-S sockname   Name this session <pid>.sockname instead of <pid>.<tty>.<host>.
+-t title      Set title. (window's name).
+-T term       Use term as $TERM for windows, rather than "screen".
+-U            Tell screen to use UTF-8 encoding.
+-v            Print "Screen version 4.00.03 (FAU) 23-Oct-06".
+-wipe         Do nothing, just clean up SockDir.
+-x            Attach to a not detached screen. (Multi display mode).
+-X            Execute <cmd> as a screen command in the specified session.
+
+Error: Unknown option Logfile
+qw13@Yaras-MacBook-Pro-6 ~ % screen -L -Logfile ~/Desktop/gateway.log /dev/cu.usbmodem1101 115200
+Use: screen [-opts] [cmd [args]]
+ or: screen -r [host.tty]
+
+Options:
+-a            Force all capabilities into each window's termcap.
+-A -[r|R]     Adapt all windows to the new display width & height.
+-c file       Read configuration file instead of '.screenrc'.
+-d (-r)       Detach the elsewhere running screen (and reattach here).
+-dmS name     Start as daemon: Screen session in detached mode.
+-D (-r)       Detach and logout remote (and reattach here).
+-D -RR        Do whatever is needed to get a screen session.
+-e xy         Change command characters.
+-f            Flow control on, -fn = off, -fa = auto.
+-h lines      Set the size of the scrollback history buffer.
+-i            Interrupt output sooner when flow control is on.
+-list         or -ls. Do nothing, just list our SockDir.
+-L            Turn on output logging.
+-m            ignore $STY variable, do create a new screen session.
+-O            Choose optimal output rather than exact vt100 emulation.
+-p window     Preselect the named window if it exists.
+-q            Quiet startup. Exits with non-zero return code if unsuccessful.
+-r            Reattach to a detached screen process.
+-R            Reattach if possible, otherwise start a new session.
+-s shell      Shell to execute rather than $SHELL.
+-S sockname   Name this session <pid>.sockname instead of <pid>.<tty>.<host>.
+-t title      Set title. (window's name).
+-T term       Use term as $TERM for windows, rather than "screen".
+-U            Tell screen to use UTF-8 encoding.
+-v            Print "Screen version 4.00.03 (FAU) 23-Oct-06".
+-wipe         Do nothing, just clean up SockDir.
+-x            Attach to a not detached screen. (Multi display mode).
+-X            Execute <cmd> as a screen command in the specified session.
+
+Error: Unknown option Logfile
+qw13@Yaras-MacBook-Pro-6 ~ % cd ~/Desktop
+
+qw13@Yaras-MacBook-Pro-6 Desktop % screen -L -h 10000 /dev/cu.usbmodem1101 115200
+[screen is terminating]
+qw13@Yaras-MacBook-Pro-6 Desktop % screen -L -h 10000 /dev/cu.usbmodem1101 115200
+[screen is terminating]
+qw13@Yaras-MacBook-Pro-6 Desktop % while true; do [ -e /dev/cu.usbmodem1101 ] && screen -L -h 10000 /dev/cu.usbmodem1101 115200; sleep 0.1; done
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+                              
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+I (2329774) th_down: INFO: [down] PULL_ACK received in 57 ms
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+                              
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+[screen is terminating]
+

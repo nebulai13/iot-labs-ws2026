@@ -1,0 +1,78 @@
+Last login: Tue Oct 20 12:31:47 on ttys024
+qw13@Yaras-MacBook-Pro-6 ~ % kill screen*
+zsh: no matches found: screen*
+qw13@Yaras-MacBook-Pro-6 ~ % kill screen 
+kill: illegal pid: screen
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls 
+There is a screen on:
+	68106.ttys024.Yaras-MacBook-Pro-6	(Attached)
+1 Socket in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % pkill screen  
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls    
+There is a screen on:
+	68106.ttys024.Yaras-MacBook-Pro-6	(Attached)
+1 Socket in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % pkill -i screen
+pkill: signalling pid 2574: Operation not permitted
+pkill: signalling pid 31066: Operation not permitted
+qw13@Yaras-MacBook-Pro-6 ~ % sudo pkill -i screen
+Password:
+Sorry, try again.
+Password:
+Sorry, try again.
+Password:
+pkill: signalling pid 31066: Operation not permitted
+qw13@Yaras-MacBook-Pro-6 ~ % kill 31066
+kill: kill 31066 failed: operation not permitted
+qw13@Yaras-MacBook-Pro-6 ~ % sudo kill 31066
+kill: 31066: Operation not permitted
+qw13@Yaras-MacBook-Pro-6 ~ % ls /dev/cu.usbmodem*
+
+/dev/cu.usbmodem1101
+qw13@Yaras-MacBook-Pro-6 ~ % screen -wipe  
+No Sockets found in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % kill 31066
+kill: kill 31066 failed: operation not permitted
+qw13@Yaras-MacBook-Pro-6 ~ % screen -X -S 65232 quit
+No screen session found.
+qw13@Yaras-MacBook-Pro-6 ~ % screen -X -S 31066 quit
+No screen session found.
+qw13@Yaras-MacBook-Pro-6 ~ % screen -X -S * quit    
+No screen session found.
+qw13@Yaras-MacBook-Pro-6 ~ % ls /dev/cu.usbmodem*
+/dev/cu.usbmodem1101
+qw13@Yaras-MacBook-Pro-6 ~ % screen -X -S 31066 quit
+No screen session found.
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls             
+There is a screen on:
+	85635.ttys030.Yaras-MacBook-Pro-6	(Attached)
+1 Socket in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % screen -X -S 85635 quit
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls             
+There is a screen on:
+	85739.ttys030.Yaras-MacBook-Pro-6	(Attached)
+1 Socket in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % pkill 85635
+qw13@Yaras-MacBook-Pro-6 ~ % pkill screen*
+zsh: no matches found: screen*
+qw13@Yaras-MacBook-Pro-6 ~ % pkill screen 
+qw13@Yaras-MacBook-Pro-6 ~ % kill 85635
+kill: kill 85635 failed: no such process
+qw13@Yaras-MacBook-Pro-6 ~ % pgrep 85635
+qw13@Yaras-MacBook-Pro-6 ~ % psgrep 85635
+zsh: command not found: psgrep
+qw13@Yaras-MacBook-Pro-6 ~ % psgrep screen
+zsh: command not found: psgrep
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls | awk '/Detached|Attached/{print $1}' | xargs -I{} screen -X -S {} quit
+qw13@Yaras-MacBook-Pro-6 ~ % screen -ls
+There is a screen on:
+	86130.ttys030.Yaras-MacBook-Pro-6	(Attached)
+1 Socket in /var/folders/q0/d_cjyy393jj_9ptttp3r_xs40000gp/T/.screen.
+
+qw13@Yaras-MacBook-Pro-6 ~ % screen -X -S 86130 quit
+qw13@Yaras-MacBook-Pro-6 ~ % 

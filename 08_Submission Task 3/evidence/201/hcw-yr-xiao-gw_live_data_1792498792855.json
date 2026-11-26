@@ -1,0 +1,429 @@
+[
+  {
+    "name": "gs.status.receive",
+    "time": "2026-10-20T12:19:26.714273595Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "data": {
+      "@type": "type.googleapis.com/ttn.lorawan.v3.GatewayStatus",
+      "time": "2026-10-20T12:19:26Z",
+      "versions": {
+        "ttn-lw-gateway-server": "3.37.0-rc1-SNAPSHOT-8ee360dbdf"
+      },
+      "ip": [
+        "89.144.194.247"
+      ],
+      "metrics": {
+        "rxin": 0,
+        "rxok": 0,
+        "rxfw": 0,
+        "ackr": 100,
+        "txin": 0,
+        "txok": 0,
+        "temp": 41
+      }
+    },
+    "correlation_ids": [
+      "gs:status:01M5CM14VTW3E91D289CTBJ8YN"
+    ],
+    "origin": "ip-10-100-12-29.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_STATUS_READ"
+      ]
+    },
+    "unique_id": "01M5CM14VTNRYC0PZBYSD4ZJA9"
+  },
+  {
+    "name": "gs.gateway.connection.stats",
+    "time": "2026-10-20T12:19:24.489764920Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "data": {
+      "@type": "type.googleapis.com/ttn.lorawan.v3.GatewayConnectionStats",
+      "connected_at": "2026-10-20T12:17:56.598300008Z",
+      "protocol": "udp",
+      "last_status_received_at": "2026-10-20T12:18:56.679469944Z",
+      "last_status": {
+        "time": "2026-10-20T12:18:56Z",
+        "versions": {
+          "ttn-lw-gateway-server": "3.37.0-rc1-SNAPSHOT-8ee360dbdf"
+        },
+        "ip": [
+          "89.144.194.247"
+        ],
+        "metrics": {
+          "ackr": 100,
+          "txin": 0,
+          "txok": 0,
+          "temp": 41,
+          "rxin": 0,
+          "rxok": 0,
+          "rxfw": 0
+        }
+      },
+      "gateway_remote_address": {
+        "ip": "89.144.194.247"
+      }
+    },
+    "origin": "ip-10-100-12-29.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_LINK",
+        "RIGHT_GATEWAY_STATUS_READ"
+      ]
+    },
+    "unique_id": "01M5CM12P9HQXN0V54C0J58YQE"
+  },
+  {
+    "name": "gs.status.receive",
+    "time": "2026-10-20T12:18:56.679508372Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "data": {
+      "@type": "type.googleapis.com/ttn.lorawan.v3.GatewayStatus",
+      "time": "2026-10-20T12:18:56Z",
+      "versions": {
+        "ttn-lw-gateway-server": "3.37.0-rc1-SNAPSHOT-8ee360dbdf"
+      },
+      "ip": [
+        "89.144.194.247"
+      ],
+      "metrics": {
+        "txok": 0,
+        "temp": 41,
+        "rxin": 0,
+        "rxok": 0,
+        "rxfw": 0,
+        "ackr": 100,
+        "txin": 0
+      }
+    },
+    "correlation_ids": [
+      "gs:status:01M5CM07H7D13NQDJNTHB8ZHXY"
+    ],
+    "origin": "ip-10-100-12-29.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_STATUS_READ"
+      ]
+    },
+    "unique_id": "01M5CM07H7YTN29V703XQAQ4E5"
+  },
+  {
+    "name": "gs.gateway.connection.stats",
+    "time": "2026-10-20T12:18:49.345984107Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "data": {
+      "@type": "type.googleapis.com/ttn.lorawan.v3.GatewayConnectionStats",
+      "connected_at": "2026-10-20T12:17:56.598300008Z",
+      "protocol": "udp",
+      "last_status_received_at": "2026-10-20T12:18:26.619446991Z",
+      "last_status": {
+        "time": "2026-10-20T12:18:26Z",
+        "versions": {
+          "ttn-lw-gateway-server": "3.37.0-rc1-SNAPSHOT-8ee360dbdf"
+        },
+        "ip": [
+          "89.144.194.247"
+        ],
+        "metrics": {
+          "rxin": 0,
+          "rxok": 0,
+          "rxfw": 0,
+          "ackr": 100,
+          "txin": 0,
+          "txok": 0,
+          "temp": 40
+        }
+      },
+      "gateway_remote_address": {
+        "ip": "89.144.194.247"
+      }
+    },
+    "origin": "ip-10-100-12-29.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_LINK",
+        "RIGHT_GATEWAY_STATUS_READ"
+      ]
+    },
+    "unique_id": "01M5CM00C18TPWNAJCQJ3GNBCB"
+  },
+  {
+    "name": "gs.status.receive",
+    "time": "2026-10-20T12:18:26.619474667Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "data": {
+      "@type": "type.googleapis.com/ttn.lorawan.v3.GatewayStatus",
+      "time": "2026-10-20T12:18:26Z",
+      "versions": {
+        "ttn-lw-gateway-server": "3.37.0-rc1-SNAPSHOT-8ee360dbdf"
+      },
+      "ip": [
+        "89.144.194.247"
+      ],
+      "metrics": {
+        "txin": 0,
+        "txok": 0,
+        "temp": 40,
+        "rxin": 0,
+        "rxok": 0,
+        "rxfw": 0,
+        "ackr": 100
+      }
+    },
+    "correlation_ids": [
+      "gs:status:01M5CKZA5V9BSSM1EKQNWNKTZS"
+    ],
+    "origin": "ip-10-100-12-29.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_STATUS_READ"
+      ]
+    },
+    "unique_id": "01M5CKZA5V713HP5JG7TXVVHFY"
+  },
+  {
+    "name": "gs.gateway.connection.stats",
+    "time": "2026-10-20T12:18:19.431217690Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "data": {
+      "@type": "type.googleapis.com/ttn.lorawan.v3.GatewayConnectionStats",
+      "connected_at": "2026-10-20T12:17:56.598300008Z",
+      "protocol": "udp",
+      "last_status_received_at": "2026-10-20T12:17:56.598440536Z",
+      "last_status": {
+        "time": "2026-10-20T12:17:56Z",
+        "versions": {
+          "ttn-lw-gateway-server": "3.37.0-rc1-SNAPSHOT-8ee360dbdf"
+        },
+        "ip": [
+          "89.144.194.247"
+        ],
+        "metrics": {
+          "rxfw": 0,
+          "ackr": 0,
+          "txin": 0,
+          "txok": 0,
+          "temp": 41,
+          "rxin": 0,
+          "rxok": 0
+        }
+      },
+      "gateway_remote_address": {
+        "ip": "89.144.194.247"
+      }
+    },
+    "origin": "ip-10-100-12-29.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_LINK",
+        "RIGHT_GATEWAY_STATUS_READ"
+      ]
+    },
+    "unique_id": "01M5CKZ357J7AQJVDYXJYSY9T4"
+  },
+  {
+    "name": "gs.gateway.connection.stats",
+    "time": "2026-10-20T12:17:56.598472558Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "data": {
+      "@type": "type.googleapis.com/ttn.lorawan.v3.GatewayConnectionStats",
+      "connected_at": "2026-10-20T12:17:56.598300008Z",
+      "protocol": "udp",
+      "gateway_remote_address": {
+        "ip": "89.144.194.247"
+      }
+    },
+    "origin": "ip-10-100-12-29.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_LINK",
+        "RIGHT_GATEWAY_STATUS_READ"
+      ]
+    },
+    "unique_id": "01M5CKYCVPPHQWCRHF9ZXE1H0S"
+  },
+  {
+    "name": "gs.status.receive",
+    "time": "2026-10-20T12:17:56.598451052Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "data": {
+      "@type": "type.googleapis.com/ttn.lorawan.v3.GatewayStatus",
+      "time": "2026-10-20T12:17:56Z",
+      "versions": {
+        "ttn-lw-gateway-server": "3.37.0-rc1-SNAPSHOT-8ee360dbdf"
+      },
+      "ip": [
+        "89.144.194.247"
+      ],
+      "metrics": {
+        "rxfw": 0,
+        "ackr": 0,
+        "txin": 0,
+        "txok": 0,
+        "temp": 41,
+        "rxin": 0,
+        "rxok": 0
+      }
+    },
+    "correlation_ids": [
+      "gs:status:01M5CKYCVPP8CEP7NV81N5QYS2"
+    ],
+    "origin": "ip-10-100-12-29.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_STATUS_READ"
+      ]
+    },
+    "unique_id": "01M5CKYCVPGGFN7H2ECHV5F3NR"
+  },
+  {
+    "name": "gs.gateway.connect",
+    "time": "2026-10-20T12:17:56.598312274Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "data": {
+      "@type": "type.googleapis.com/ttn.lorawan.v3.GatewayConnectionStats",
+      "connected_at": "2026-10-20T12:17:56.598300008Z",
+      "protocol": "udp",
+      "gateway_remote_address": {
+        "ip": "89.144.194.247"
+      }
+    },
+    "origin": "ip-10-100-12-29.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_LINK",
+        "RIGHT_GATEWAY_STATUS_READ"
+      ]
+    },
+    "unique_id": "01M5CKYCVPKH5KQE17KZ8AS54K"
+  },
+  {
+    "time": "2026-10-20T12:14:46.023Z",
+    "name": "synthetic.status.filter_disabled",
+    "isError": false,
+    "isSynthetic": true,
+    "unique_id": "synthetic.1792498486023"
+  },
+  {
+    "name": "gateway.create",
+    "time": "2026-10-20T12:12:57.758367383Z",
+    "identifiers": [
+      {
+        "gateway_ids": {
+          "gateway_id": "hcw-yr-xiao-gw",
+          "eui": "ACA704FFFE2B70C4"
+        }
+      }
+    ],
+    "correlation_ids": [
+      "rpc:/ttn.lorawan.v3.GatewayRegistry/Create:605174f0-1d24-4846-8afe-dacc0d96f256"
+    ],
+    "origin": "ip-10-100-15-227.eu-west-1.compute.internal",
+    "context": {
+      "tenant-id": "CgN0dG4="
+    },
+    "visibility": {
+      "rights": [
+        "RIGHT_GATEWAY_INFO"
+      ]
+    },
+    "authentication": {
+      "type": "Bearer",
+      "token_type": "AccessToken",
+      "token_id": "J6A7AIQOSLQTYOMGC7CZJTHGOYNWA3XRPXR4PTY"
+    },
+    "remote_ip": "89.144.194.247",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+    "unique_id": "01M5CKN90Y367HCFXRTTKXNTGV"
+  }
+]

@@ -1,0 +1,174 @@
+[2026-11-26 01:32:51] Advertised Device: Name: , Address: 4d:f9:ab:1b:1e:fe, manufacturer data: 4c00160800ade8ed8ff3358e, rssi: -42 
+[2026-11-26 01:32:51] Advertised Device: Name: , Address: d0:ef:cf:62:11:98, manufacturer data: 4c0012020000, rssi: -49 
+[2026-11-26 01:32:53] Advertised Device: Name: , Address: ce:05:52:c6:6e:b5, manufacturer data: 4c0012020000, rssi: -44 
+[2026-11-26 01:32:54] Advertised Device: Name: , Address: e1:ed:5b:3b:57:c3, manufacturer data: 4c0012020003, rssi: -89 
+[2026-11-26 01:32:54] Advertised Device: Name: , Address: 44:cb:8b:5a:d6:2a, rssi: -96 
+[2026-11-26 01:32:54] Advertised Device: Name: , Address: 7b:a3:90:ed:21:6c, manufacturer data: 4c000719010a20040990001184c501e634e1c7847caf5eaaebff68144d, rssi: -97 
+[2026-11-26 01:32:54] Advertised Device: Name: , Address: de:8d:31:69:9f:ea, manufacturer data: 4c0012023401, rssi: -96 
+[2026-11-26 01:32:54] Devices found: 16
+[2026-11-26 01:32:54] Scan done!
+[2026-11-26 01:33:04] Advertised Device: Name: , Address: 6b:3a:08:cf:c1:c0, manufacturer data: 4c0010073e1f8805ccf008, txPower: 0, rssi: -42 
+[2026-11-26 01:33:04] Advertised Device: Name: , Address: 57:0f:1a:b3:22:09, manufacturer data: 4c001006031dc6e79838, txPower: 17, rssi: -90 
+[2026-11-26 01:33:04] Advertised Device: Name: , Address: 6e:21:70:b8:38:fe, manufacturer data: 4c000c0e08492d2220500ef6183dbf4ed5d41006441dc7854048, rssi: -46 
+[2026-11-26 01:33:04] Advertised Device: Name: JBL PartyBox Stage 320, Address: 54:5c:93:7c:c5:a8, manufacturer data: cb0edd2001d3e4000038040000505e5c4fe9b100410000000000, txPower: -4, rssi: -75 
+[2026-11-26 01:33:04] Advertised Device: Name: , Address: 6c:d9:c3:da:01:dd, manufacturer data: 4c000c0e08492d2220500ef6183dbf4ed5d41006441dc7854048, rssi: -46 
+[2026-11-26 01:33:04] Advertised Device: Name: , Address: 64:09:fb:c3:78:2b, manufacturer data: 4c000908130ac0a8b2391b581608008e655e942cad77, rssi: -45 
+[2026-11-26 01:33:04] Advertised Device: Name: JBL PartyBox Stage 320, Address: 4c:93:87:bb:07:b2, txPower: -4, rssi: -75, serviceData: ?ζ$??!??!?? 
+[2026-11-26 01:33:04] Advertised Device: Name: , Address: 2d:fc:04:41:d8:de, manufacturer data: 060001092022114c437bdd6faf5e48318025d663a11d58d9bf28c4cf0c, rssi: -86 
+[2026-11-26 01:33:05] Advertised Device: Name: , Address: 4d:f9:ab:1b:1e:fe, manufacturer data: 4c00160800ade8ed8ff3358e, rssi: -41 
+[2026-11-26 01:33:05] Advertised Device: Name: , Address: ce:05:52:c6:6e:b5, manufacturer data: 4c0012020000, rssi: -42 
+[2026-11-26 01:33:05] Advertised Device: Name: , Address: d0:ef:cf:62:11:98, manufacturer data: 4c0012020000, rssi: -46 
+[2026-11-26 01:33:06] Advertised Device: Name: , Address: e1:ed:5b:3b:57:c3, manufacturer data: 4c0012020003, rssi: -85 
+[2026-11-26 01:33:09] Advertised Device: Name: , Address: 44:cb:8b:5a:d6:2a, rssi: -98 
+[2026-11-26 01:33:09] Advertised Device: Name: , Address: 7b:a3:90:ed:21:6c, manufacturer data: 4c000719010a20040990001184c501e634e1c7847caf5eaaebff68144d, rssi: -95 
+[2026-11-26 01:33:09] Advertised Device: Name: G-5E79F9, Address: a4:c1:38:fb:39:4c, manufacturer data: 600196204c39fb38, serviceUUID: 00001800-0000-1000-8000-00805f9b34fb, rssi: -99 
+[2026-11-26 01:33:09] Advertised Device: Name: , Address: de:8d:31:69:9f:ea, manufacturer data: 4c0012023401, rssi: -94 
+[2026-11-26 01:33:09] Advertised Device: Name: D2J194202775, Address: f8:30:02:3f:4a:9e, serviceUUID: 0000fe79-0000-1000-8000-00805f9b34fb, rssi: -99 
+[2026-11-26 01:33:09] Devices found: 17
+[2026-11-26 01:33:09] Scan done!
+^C
+qw13@Mac sketches % clear
+
+qw13@Mac sketches % "$CLI" lib install "Grove Temperature And Humidity Sensor"
+Downloading Grove Temperature And Humidity Sensor@2.0.2...
+Grove Temperature And Humidity Sensor@2.0.2 downloaded                                                                                               
+Installing Grove Temperature And Humidity Sensor@2.0.2...
+Installed Grove Temperature And Humidity Sensor@2.0.2
+qw13@Mac sketches % "$CLI" compile -u --fqbn esp32:esp32:XIAO_ESP32S3 -p /dev/cu.usbmodem1101 UE5_T3_BLE_DHT20_YR
+/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/12_Submission Task 5/_notes/sketches/UE5_T3_BLE_DHT20_YR/UE5_T3_BLE_DHT20_YR.ino: In function 'void setup()':
+/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/12_Submission Task 5/_notes/sketches/UE5_T3_BLE_DHT20_YR/UE5_T3_BLE_DHT20_YR.ino:29:17: error: could not convert 'dht.DHT::begin()' from 'void' to 'bool'
+   29 |   if (!dht.begin()) {                                                 // YR: report a failed sensor init
+      |        ~~~~~~~~~^~
+      |                 |
+      |                 void
+/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/12_Submission Task 5/_notes/sketches/UE5_T3_BLE_DHT20_YR/UE5_T3_BLE_DHT20_YR.ino:29:17: error: in argument to unary !
+
+Used library                          Version Path
+BLE                                   3.3.12  /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/BLE
+Grove Temperature And Humidity Sensor 2.0.2   /Users/qw13/Documents/Arduino/libraries/Grove_Temperature_And_Humidity_Sensor
+Wire                                  3.3.12  /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/Wire
+
+Used platform Version Path
+esp32:esp32   3.3.12  /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12
+Error during build: exit status 1
+qw13@Mac sketches % [200~"$CLI" monitor -p /dev/cu.usbmodem1101 -c baudrate=115200 --timestamp | tee "../../evidence/01_2026-11-26_ble/logs/UE5_T3_serial_1101.txt"~
+qw13@Mac sketches % "$CLI" monitor -p /dev/cu.usbmodem1101 -c baudrate=115200 --timestamp | tee "../../evidence/01_2026-11-26_ble/logs/UE5_T3_serial_1101.txt"
+[2026-11-26 01:35:33] Starting BLE work!
+[2026-11-26 01:35:33] Characteristic defined! Now you can read it in your phone!
+^C
+qw13@Mac sketches % "$CLI" compile -u --fqbn esp32:esp32:XIAO_ESP32S3 -p /dev/cu.usbmodem1101 UE5_T3_BLE_DHT20_YR
+Sketch uses 586820 bytes (17%) of program storage space. Maximum is 3342336 bytes.
+Global variables use 28936 bytes (8%) of dynamic memory, leaving 298744 bytes for local variables. Maximum is 327680 bytes.
+esptool v5.3.1
+Connected to ESP32-S3 on /dev/cu.usbmodem1101:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                ac:a7:04:2b:70:5c
+
+Stub flasher running.
+Changing baud rate to 921600...
+Changed.
+
+Configuring flash size...
+
+Writing '/Users/qw13/Library/Caches/arduino/sketches/B6D9A8E6DF92C8745A45BFF63B9FE235/UE5_T3_BLE_DHT20_YR.ino.bootloader.bin' at 0x00000000...
+Flash will be erased from 0x00000000 to 0x00004fff...
+Wrote 19968 bytes (12992 compressed) at 0x00000000 in 0.3 seconds (594.1 kbit/s).
+Hash of data verified.
+
+Writing '/Users/qw13/Library/Caches/arduino/sketches/B6D9A8E6DF92C8745A45BFF63B9FE235/UE5_T3_BLE_DHT20_YR.ino.partitions.bin' at 0x00008000...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Wrote 3072 bytes (146 compressed) at 0x00008000 in 0.0 seconds (569.3 kbit/s).
+Hash of data verified.
+
+Writing '/Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/tools/partitions/boot_app0.bin' at 0x0000e000...
+Flash will be erased from 0x0000e000 to 0x0000ffff...
+Wrote 8192 bytes (47 compressed) at 0x0000e000 in 0.1 seconds (755.0 kbit/s).
+Hash of data verified.
+
+Writing '/Users/qw13/Library/Caches/arduino/sketches/B6D9A8E6DF92C8745A45BFF63B9FE235/UE5_T3_BLE_DHT20_YR.ino.bin' at 0x00010000...
+Flash will be erased from 0x00010000 to 0x0009ffff...
+Wrote 586976 bytes (365401 compressed) at 0x00010000 in 3.6 seconds (1303.2 kbit/s).
+Hash of data verified.
+
+Hard resetting via RTS pin...
+qw13@Mac sketches % "$CLI" monitor -p /dev/cu.usbmodem1101 -c baudrate=115200 --timestamp | tee "../../evidence/01_2026-11-26_ble/logs/UE5_T3_serial_1101.txt"
+[2026-11-26 01:39:15] Starting BLE work!
+[2026-11-26 01:39:15] Failed to set system conf reg 
+[2026-11-26 01:39:15] 
+[2026-11-26 01:39:15] Characteristic defined! Now you can read it in your phone!
+[2026-11-26 01:39:15] T:20.81,H:48.00
+[2026-11-26 01:39:15] T:20.80,H:48.00
+[2026-11-26 01:39:15] T:20.80,H:47.98
+[2026-11-26 01:39:16] T:20.83,H:48.02
+[2026-11-26 01:39:18] T:20.84,H:47.92
+[2026-11-26 01:39:20] T:20.81,H:47.96
+[2026-11-26 01:39:22] T:20.83,H:47.96
+[2026-11-26 01:39:24] T:20.85,H:47.95
+[2026-11-26 01:39:26] T:20.85,H:47.98
+[2026-11-26 01:39:29] T:20.85,H:47.94
+[2026-11-26 01:39:31] T:20.84,H:47.90
+[2026-11-26 01:39:33] T:20.88,H:47.94
+[2026-11-26 01:39:35] T:20.87,H:47.93
+[2026-11-26 01:39:37] T:20.86,H:47.90
+[2026-11-26 01:39:39] T:20.87,H:47.92
+[2026-11-26 01:39:41] T:20.86,H:47.89
+[2026-11-26 01:39:43] T:20.85,H:47.89
+[2026-11-26 01:39:45] T:20.88,H:47.89
+[2026-11-26 01:39:47] T:20.90,H:47.85
+[2026-11-26 01:39:49] T:20.89,H:47.90
+[2026-11-26 01:39:51] T:20.88,H:47.88
+[2026-11-26 01:39:53] T:20.87,H:47.84
+[2026-11-26 01:39:56] T:20.89,H:47.89
+[2026-11-26 01:39:58] T:20.89,H:47.85
+[2026-11-26 01:40:00] T:20.90,H:47.82
+[2026-11-26 01:40:02] T:20.90,H:47.75
+[2026-11-26 01:40:04] T:20.92,H:47.79
+[2026-11-26 01:40:06] T:20.91,H:47.74
+[2026-11-26 01:40:08] T:20.92,H:47.72
+[2026-11-26 01:40:10] T:20.92,H:47.74
+[2026-11-26 01:40:12] T:20.91,H:47.73
+[2026-11-26 01:40:14] T:20.90,H:47.73
+[2026-11-26 01:40:16] T:20.92,H:47.73
+[2026-11-26 01:40:18] T:20.91,H:47.69
+[2026-11-26 01:40:20] T:20.94,H:47.72
+[2026-11-26 01:40:23] T:20.91,H:47.69
+[2026-11-26 01:40:25] T:20.92,H:47.71
+[2026-11-26 01:40:27] T:20.93,H:47.64
+[2026-11-26 01:40:29] T:20.92,H:47.61
+[2026-11-26 01:40:31] T:20.94,H:47.63
+[2026-11-26 01:40:33] T:20.93,H:47.61
+[2026-11-26 01:40:35] T:20.95,H:47.62
+[2026-11-26 01:40:37] T:20.97,H:47.60
+[2026-11-26 01:40:39] T:20.96,H:47.61
+[2026-11-26 01:40:41] T:20.96,H:47.60
+[2026-11-26 01:40:43] T:20.94,H:47.61
+[2026-11-26 01:40:45] T:20.98,H:47.54
+[2026-11-26 01:40:47] T:20.97,H:47.59
+[2026-11-26 01:40:50] T:20.95,H:47.48
+[2026-11-26 01:40:52] T:20.95,H:47.51
+[2026-11-26 01:40:54] T:20.94,H:47.52
+[2026-11-26 01:40:56] T:20.95,H:47.52
+[2026-11-26 01:40:58] T:20.95,H:47.52
+[2026-11-26 01:41:00] T:20.98,H:47.53
+[2026-11-26 01:41:02] T:20.95,H:47.48
+[2026-11-26 01:41:04] T:20.97,H:47.53
+[2026-11-26 01:41:06] T:20.99,H:47.50
+[2026-11-26 01:41:08] T:20.97,H:47.52
+[2026-11-26 01:41:10] T:20.98,H:47.54
+[2026-11-26 01:41:12] T:20.98,H:47.51
+[2026-11-26 01:41:14] T:20.96,H:47.49
+[2026-11-26 01:41:17] T:20.99,H:47.53
+[2026-11-26 01:41:19] T:21.01,H:47.45
+[2026-11-26 01:41:21] T:21.00,H:47.51
+[2026-11-26 01:41:23] T:20.99,H:47.47
+[2026-11-26 01:41:25] T:20.99,H:47.44
+[2026-11-26 01:41:27] T:21.00,H:47.49
+[2026-11-26 01:41:29] T:21.01,H:47.44
+[2026-11-26 01:41:31] T:21.00,H:47.42
+[2026-11-26 01:41:33] T:21.01,H:47.38
+[2026-11-26 01:41:35] T:21.01,H:47.32
+[2026-11-26 01:41:37] T:21.01,H:47.38
+[

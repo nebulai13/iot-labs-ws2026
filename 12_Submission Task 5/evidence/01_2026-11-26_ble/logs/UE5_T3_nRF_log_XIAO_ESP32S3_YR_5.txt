@@ -1,0 +1,545 @@
+[01:04:39.721] Normal: Scanner On.
+[01:04:39.725] Normal: Device Scanned.
+[01:04:39.725] Debug: [Callback] centralManager(central, didDiscover: peripheral, advertisementData: ["kCBAdvDataRxSecondaryPHY": 0, "kCBAdvDataRxPrimaryPHY": 129, "kCBAdvDataLocalName": XIAO_ESP32S3_YR, "kCBAdvDataIsConnectable": 1, "kCBAdvDataServiceUUIDs": <__NSArrayM 0x1091e7600>(
+4FAFC201-1FB5-459E-8FCC-C5C9C331914B
+)
+, "kCBAdvDataTimestamp": 817344279.724169], rssi: -43)
+[01:05:20.933] Verbose: Connecting...
+[01:05:20.933] Debug: cbCentralManager.connect()
+[01:05:21.827] Debug: [Callback] centralManager(central, didFailToConnect: peripheral, error: Peer removed pairing information)
+[01:05:21.827] Error: Failed to Connect: Peer removed pairing information
+[01:05:28.780] Verbose: Connecting...
+[01:05:28.780] Debug: cbCentralManager.connect()
+[01:06:19.201] Verbose: Connecting...
+[01:06:19.201] Debug: cbCentralManager.connect()
+[01:06:39.701] Normal: Scanner Off.
+[01:11:51.292] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: nil)
+[01:11:51.293] Normal: Disconnected.
+[01:12:07.506] Verbose: Connecting...
+[01:12:07.506] Debug: cbCentralManager.connect()
+[01:13:09.367] Normal: Scanner On.
+[01:14:52.609] Normal: Device Scanned.
+[01:14:52.609] Debug: [Callback] centralManager(central, didDiscover: peripheral, advertisementData: ["kCBAdvDataRxPrimaryPHY": 129, "kCBAdvDataServiceUUIDs": <__NSArrayM 0x11b500c60>(
+4FAFC201-1FB5-459E-8FCC-C5C9C331914B
+)
+, "kCBAdvDataIsConnectable": 1, "kCBAdvDataRxSecondaryPHY": 0, "kCBAdvDataTimestamp": 817344892.607843], rssi: -41)
+[01:14:59.375] Verbose: Connecting...
+[01:14:59.375] Debug: cbCentralManager.connect()
+[01:15:00.286] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[01:15:00.286] Normal: Connected.
+[01:15:00.286] Verbose: Discovering Services...
+[01:15:00.286] Debug: peripheral.discoverServices(nil)
+[01:15:00.641] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[01:15:00.641] Verbose: Discovering Included Services for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:15:00.641] Debug: peripheral.discoverIncludedServices(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:15:00.641] Normal: Discovered 4FAFC201-1FB5-459E-8FCC-C5C9C331914B Services.
+[01:15:00.642] Verbose: Discovering Characteristics for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:15:00.642] Debug: peripheral.discoverCharacteristics(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:15:00.703] Debug: [Callback] peripheral(peripheral, didDiscoverIncludedServicesFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:15:00.703] Normal: Service Discovery returned nil Services.
+[01:15:00.821] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:15:00.821] Verbose: Discovering Descriptors for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:15:00.821] Debug: peripheral.discoverDescriptors(for: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:15:00.822] Normal: Discovered BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristics for Service 4FAFC201-1FB5-459E-8FCC-C5C9C331914B.
+[01:15:00.881] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:15:00.882] Normal: BEB5483E-36E1-4688-B7F5-EA07361B26A8 has no Descriptors.
+[01:15:09.375] Normal: Scanner Off.
+[01:21:54.245] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:21:54.245] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:21:54.342] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:21:54.345] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 4865 6C6C 6F20 576F 726C 64.
+[01:21:54.345] Application: "4865 6C6C 6F20 576F 726C 64" value received.
+[01:21:57.012] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:21:57.012] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:21:57.072] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:22:36.199] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:22:36.199] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:22:36.252] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:23:15.136] Normal: Changed Data Parser for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to UTF8
+[01:23:15.137] Application: Data Parser for BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristic set to UTF-8
+[01:23:19.140] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:23:19.140] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:23:19.182] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:23:47.270] Verbose: Writing '4865 6C6C 6F20 4361 6E21' to Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8
+[01:23:47.270] Debug: peripheral.writeValue(4865 6C6C 6F20 4361 6E21, forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:23:47.270] Application: Writing value 'Hello Can!' to BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristic
+[01:23:47.321] Debug: [Callback] peripheral(peripheral, didWriteValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:23:47.321] Normal: Wrote 48656c6c6f2043616e21 to BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristic
+[01:23:47.321] Application: Wrote 'Hello Can!' to BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristic
+[01:25:53.187] Verbose: Disconnecting...
+[01:25:53.187] Debug: cbCentralManager.cancelPeripheralConnection()
+[01:25:53.188] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: nil)
+[01:25:53.188] Normal: Disconnected.
+[01:25:58.602] Verbose: Connecting...
+[01:25:58.602] Debug: cbCentralManager.connect()
+[01:26:47.322] Normal: Scanner On.
+[01:28:16.656] Normal: Device Scanned.
+[01:28:16.656] Debug: [Callback] centralManager(central, didDiscover: peripheral, advertisementData: ["kCBAdvDataRxSecondaryPHY": 0, "kCBAdvDataRxPrimaryPHY": 129, "kCBAdvDataServiceUUIDs": <__NSArrayM 0x11676cc90>(
+4FAFC201-1FB5-459E-8FCC-C5C9C331914B
+)
+, "kCBAdvDataIsConnectable": 1, "kCBAdvDataTimestamp": 817345696.654309], rssi: -36)
+[01:28:18.663] Verbose: Connecting...
+[01:28:18.663] Debug: cbCentralManager.connect()
+[01:28:19.337] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[01:28:19.337] Normal: Connected.
+[01:28:19.337] Verbose: Discovering Services...
+[01:28:19.338] Debug: peripheral.discoverServices(nil)
+[01:28:19.872] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[01:28:19.872] Verbose: Discovering Included Services for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:28:19.872] Debug: peripheral.discoverIncludedServices(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:28:19.872] Normal: Discovered 4FAFC201-1FB5-459E-8FCC-C5C9C331914B Services.
+[01:28:19.872] Verbose: Discovering Characteristics for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:28:19.872] Debug: peripheral.discoverCharacteristics(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:28:19.931] Debug: [Callback] peripheral(peripheral, didDiscoverIncludedServicesFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:28:19.931] Normal: Service Discovery returned nil Services.
+[01:28:20.051] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:28:20.052] Verbose: Discovering Descriptors for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:28:20.052] Debug: peripheral.discoverDescriptors(for: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:28:20.053] Normal: Discovered BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristics for Service 4FAFC201-1FB5-459E-8FCC-C5C9C331914B.
+[01:28:20.111] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:28:20.112] Normal: BEB5483E-36E1-4688-B7F5-EA07361B26A8 has no Descriptors.
+[01:28:25.208] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:28:25.208] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:28:25.331] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:28:25.332] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 4865 6C6C 6F20 576F 726C 64.
+[01:28:25.332] Application: "4865 6C6C 6F20 576F 726C 64" value received.
+[01:28:27.292] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:28:27.292] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:28:27.341] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:28:30.199] Normal: Changed Data Parser for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to UTF8
+[01:28:30.199] Application: Data Parser for BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristic set to UTF-8
+[01:28:31.784] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:28:31.784] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:28:31.841] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:28:40.271] Verbose: Writing '4865 6C6C 6F20 4361 6E21' to Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8
+[01:28:40.271] Debug: peripheral.writeValue(4865 6C6C 6F20 4361 6E21, forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:28:40.271] Application: Writing value 'Hello Can!' to BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristic
+[01:28:40.332] Debug: [Callback] peripheral(peripheral, didWriteValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:28:40.332] Normal: Wrote 48656c6c6f2043616e21 to BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristic
+[01:28:40.332] Application: Wrote 'Hello Can!' to BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristic
+[01:28:43.381] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:28:43.381] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:28:43.481] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:28:43.483] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 4865 6C6C 6F20 4361 6E21.
+[01:28:43.483] Application: "Hello Can!" value received.
+[01:28:44.276] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:28:44.276] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:28:44.351] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:28:47.327] Normal: Scanner Off.
+[01:28:49.439] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:28:49.439] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:28:49.482] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:28:53.774] Verbose: Disconnecting...
+[01:28:53.774] Debug: cbCentralManager.cancelPeripheralConnection()
+[01:28:53.774] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: nil)
+[01:28:53.774] Normal: Disconnected.
+[01:30:39.304] Debug: [Callback] centralManager(central, didDiscover: peripheral, advertisementData: ["kCBAdvDataIsConnectable": 1, "kCBAdvDataRxPrimaryPHY": 129, "kCBAdvDataServiceUUIDs": <__NSArrayM 0x118a53120>(
+4FAFC201-1FB5-459E-8FCC-C5C9C331914B
+)
+, "kCBAdvDataTimestamp": 817345839.303712, "kCBAdvDataRxSecondaryPHY": 0], rssi: -39)
+[01:30:39.274] Normal: Scanner On.
+[01:30:39.304] Normal: Device Scanned.
+[01:30:52.122] Verbose: Connecting...
+[01:30:52.122] Debug: cbCentralManager.connect()
+[01:30:52.758] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[01:30:52.758] Normal: Connected.
+[01:30:52.758] Verbose: Discovering Services...
+[01:30:52.758] Debug: peripheral.discoverServices(nil)
+[01:30:53.111] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[01:30:53.112] Verbose: Discovering Included Services for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:30:53.112] Debug: peripheral.discoverIncludedServices(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:30:53.112] Normal: Discovered 4FAFC201-1FB5-459E-8FCC-C5C9C331914B Services.
+[01:30:53.112] Verbose: Discovering Characteristics for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:30:53.112] Debug: peripheral.discoverCharacteristics(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:30:53.171] Debug: [Callback] peripheral(peripheral, didDiscoverIncludedServicesFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:30:53.171] Normal: Service Discovery returned nil Services.
+[01:30:53.291] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:30:53.292] Verbose: Discovering Descriptors for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:30:53.292] Debug: peripheral.discoverDescriptors(for: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:30:53.293] Normal: Discovered BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristics for Service 4FAFC201-1FB5-459E-8FCC-C5C9C331914B.
+[01:30:53.351] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:30:53.352] Normal: BEB5483E-36E1-4688-B7F5-EA07361B26A8 has no Descriptors.
+[01:39:03.828] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: The connection has timed out unexpectedly.)
+[01:39:03.828] Normal: Disconnected.
+[01:39:03.841] Normal: Scanner Off.
+[01:42:53.846] Verbose: Connecting...
+[01:42:53.846] Debug: cbCentralManager.connect()
+[01:42:54.556] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[01:42:54.557] Normal: Connected.
+[01:42:54.557] Verbose: Discovering Services...
+[01:42:54.557] Debug: peripheral.discoverServices(nil)
+[01:42:54.940] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[01:42:54.941] Verbose: Discovering Included Services for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:42:54.941] Debug: peripheral.discoverIncludedServices(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:42:54.941] Normal: Discovered 4FAFC201-1FB5-459E-8FCC-C5C9C331914B Services.
+[01:42:54.941] Verbose: Discovering Characteristics for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:42:54.941] Debug: peripheral.discoverCharacteristics(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:42:55.000] Debug: [Callback] peripheral(peripheral, didDiscoverIncludedServicesFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:42:55.000] Normal: Service Discovery returned nil Services.
+[01:42:55.120] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:42:55.121] Verbose: Discovering Descriptors for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:42:55.121] Debug: peripheral.discoverDescriptors(for: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:42:55.122] Normal: Discovered BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristics for Service 4FAFC201-1FB5-459E-8FCC-C5C9C331914B.
+[01:42:55.240] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:42:55.244] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8
+[01:42:55.617] Verbose: Disconnecting...
+[01:42:55.617] Debug: cbCentralManager.cancelPeripheralConnection()
+[01:42:55.617] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: nil)
+[01:42:55.617] Normal: Disconnected.
+[01:45:06.350] Debug: [Callback] centralManager(central, didDiscover: peripheral, advertisementData: ["kCBAdvDataTimestamp": 817346706.348483, "kCBAdvDataServiceUUIDs": <__NSArrayM 0x11b172880>(
+4FAFC201-1FB5-459E-8FCC-C5C9C331914B
+)
+, "kCBAdvDataRxPrimaryPHY": 129, "kCBAdvDataRxSecondaryPHY": 0, "kCBAdvDataIsConnectable": 1], rssi: -35)
+[01:43:21.845] Normal: Scanner On.
+[01:45:06.350] Normal: Device Scanned.
+[01:45:13.602] Verbose: Connecting...
+[01:45:13.602] Debug: cbCentralManager.connect()
+[01:45:14.235] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[01:45:14.235] Normal: Connected.
+[01:45:14.235] Verbose: Discovering Services...
+[01:45:14.235] Debug: peripheral.discoverServices(nil)
+[01:45:14.590] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[01:45:14.591] Verbose: Discovering Included Services for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:45:14.591] Debug: peripheral.discoverIncludedServices(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:45:14.591] Normal: Discovered 4FAFC201-1FB5-459E-8FCC-C5C9C331914B Services.
+[01:45:14.591] Verbose: Discovering Characteristics for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:45:14.591] Debug: peripheral.discoverCharacteristics(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:45:14.680] Debug: [Callback] peripheral(peripheral, didDiscoverIncludedServicesFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:45:14.680] Normal: Service Discovery returned nil Services.
+[01:45:14.800] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:45:14.801] Verbose: Discovering Descriptors for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:45:14.801] Debug: peripheral.discoverDescriptors(for: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:45:14.802] Normal: Discovered BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristics for Service 4FAFC201-1FB5-459E-8FCC-C5C9C331914B.
+[01:45:14.921] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:45:14.922] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8
+[01:45:21.850] Normal: Scanner Off.
+[01:45:58.718] Verbose: Reading Descriptor Client Characteristic Configuration...
+[01:45:58.718] Debug: peripheral.readValue(forDescriptor: 2902)
+[01:45:58.781] Debug: [Callback] peripheral(peripheral, didUpdateValueForDescriptor: 2902, error: nil)
+[01:46:00.268] Verbose: Reading Descriptor Client Characteristic Configuration...
+[01:46:00.268] Debug: peripheral.readValue(forDescriptor: 2902)
+[01:46:00.311] Debug: [Callback] peripheral(peripheral, didUpdateValueForDescriptor: 2902, error: nil)
+[01:46:01.533] Verbose: Reading Descriptor Client Characteristic Configuration...
+[01:46:01.533] Debug: peripheral.readValue(forDescriptor: 2902)
+[01:46:01.601] Debug: [Callback] peripheral(peripheral, didUpdateValueForDescriptor: 2902, error: nil)
+[01:46:16.431] Verbose: Reading Descriptor Client Characteristic Configuration...
+[01:46:16.431] Debug: peripheral.readValue(forDescriptor: 2902)
+[01:46:16.481] Debug: [Callback] peripheral(peripheral, didUpdateValueForDescriptor: 2902, error: nil)
+[01:46:20.700] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:46:20.700] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:46:20.741] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:46:20.741] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 302C 483A 3437 2E30 33.
+[01:46:20.741] Application: "543A 3231 2E31 302C 483A 3437 2E30 33" value received.
+[01:46:22.762] Verbose: Reading Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:46:22.762] Debug: peripheral.readValue(forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:46:22.811] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:46:24.662] Verbose: Writing '01' to Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8
+[01:46:24.662] Debug: peripheral.setNotifyValue(01, forCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:46:24.663] Application: Setting Boolean true for Notifying Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8
+[01:46:24.700] Debug: [Callback] peripheral(peripheral, didUpdateNotificationStateFor: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:46:25.781] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:46:25.782] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 302C 483A 3437 2E30 34.
+[01:46:25.782] Application: "543A 3231 2E31 302C 483A 3437 2E30 34" value received.
+[01:46:31.871] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:46:31.872] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 322C 483A 3437 2E31 31.
+[01:46:31.872] Application: "543A 3231 2E31 322C 483A 3437 2E31 31" value received.
+[01:46:37.931] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:46:37.932] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 332C 483A 3437 2E31 31.
+[01:46:37.932] Application: "543A 3231 2E31 332C 483A 3437 2E31 31" value received.
+[01:46:44.021] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:46:44.022] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 322C 483A 3437 2E31 33.
+[01:46:44.022] Application: "543A 3231 2E31 322C 483A 3437 2E31 33" value received.
+[01:46:44.346] Normal: Changed Data Parser for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to UTF8
+[01:46:44.346] Application: Data Parser for BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristic set to UTF-8
+[01:46:50.110] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:46:50.112] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 332C 483A 3437 2E30 39.
+[01:46:50.112] Application: "T:21.13,H:47.09" value received.
+[01:46:56.171] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:46:56.172] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 322C 483A 3437 2E31 32.
+[01:46:56.172] Application: "T:21.12,H:47.12" value received.
+[01:47:02.261] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:02.262] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 332C 483A 3437 2E31 32.
+[01:47:02.262] Application: "T:21.13,H:47.12" value received.
+[01:47:08.320] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:08.322] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 322C 483A 3437 2E31 33.
+[01:47:08.322] Application: "T:21.12,H:47.13" value received.
+[01:47:14.410] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:14.412] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 322C 483A 3437 2E31 32.
+[01:47:14.412] Application: "T:21.12,H:47.12" value received.
+[01:47:20.471] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:20.472] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 332C 483A 3437 2E30 37.
+[01:47:20.472] Application: "T:21.13,H:47.07" value received.
+[01:47:26.561] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:26.562] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 322C 483A 3437 2E30 38.
+[01:47:26.562] Application: "T:21.12,H:47.08" value received.
+[01:47:32.651] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:32.652] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 332C 483A 3437 2E31 32.
+[01:47:32.652] Application: "T:21.13,H:47.12" value received.
+[01:47:38.711] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:38.712] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 342C 483A 3437 2E30 35.
+[01:47:38.712] Application: "T:21.14,H:47.05" value received.
+[01:47:44.800] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:44.802] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E32 362C 483A 3533 2E30 39.
+[01:47:44.802] Application: "T:22.26,H:53.09" value received.
+[01:47:50.860] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:50.860] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E36 312C 483A 3633 2E35 39.
+[01:47:50.861] Application: "T:22.61,H:63.59" value received.
+[01:47:56.951] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:47:56.952] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E38 342C 483A 3638 2E34 30.
+[01:47:56.952] Application: "T:22.84,H:68.40" value received.
+[01:48:03.010] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:03.012] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3233 2E35 312C 483A 3732 2E30 31.
+[01:48:03.012] Application: "T:23.51,H:72.01" value received.
+[01:48:09.100] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:09.102] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3233 2E33 332C 483A 3638 2E35 37.
+[01:48:09.102] Application: "T:23.33,H:68.57" value received.
+[01:48:15.161] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:15.162] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3233 2E32 362C 483A 3634 2E30 35.
+[01:48:15.162] Application: "T:23.26,H:64.05" value received.
+[01:48:21.251] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:21.252] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3233 2E32 302C 483A 3630 2E31 31.
+[01:48:21.252] Application: "T:23.20,H:60.11" value received.
+[01:48:27.341] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:27.341] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3233 2E31 322C 483A 3536 2E37 35.
+[01:48:27.341] Application: "T:23.12,H:56.75" value received.
+[01:48:33.401] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:33.402] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3233 2E30 322C 483A 3534 2E30 39.
+[01:48:33.402] Application: "T:23.02,H:54.09" value received.
+[01:48:39.491] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:39.492] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E39 342C 483A 3531 2E39 38.
+[01:48:39.492] Application: "T:22.94,H:51.98" value received.
+[01:48:45.551] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:45.551] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E38 352C 483A 3530 2E34 38.
+[01:48:45.551] Application: "T:22.85,H:50.48" value received.
+[01:48:51.641] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:51.641] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E37 372C 483A 3439 2E36 32.
+[01:48:51.642] Application: "T:22.77,H:49.62" value received.
+[01:48:57.700] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:48:57.701] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E36 382C 483A 3438 2E38 30.
+[01:48:57.701] Application: "T:22.68,H:48.80" value received.
+[01:49:03.791] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:03.791] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E36 302C 483A 3438 2E31 37.
+[01:49:03.791] Application: "T:22.60,H:48.17" value received.
+[01:49:09.880] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:09.881] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E35 312C 483A 3437 2E34 38.
+[01:49:09.881] Application: "T:22.51,H:47.48" value received.
+[01:49:15.940] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:15.941] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E34 352C 483A 3436 2E39 32.
+[01:49:15.941] Application: "T:22.45,H:46.92" value received.
+[01:49:22.030] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:22.031] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E33 362C 483A 3436 2E35 34.
+[01:49:22.031] Application: "T:22.36,H:46.54" value received.
+[01:49:28.090] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:28.091] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E32 392C 483A 3436 2E32 38.
+[01:49:28.091] Application: "T:22.29,H:46.28" value received.
+[01:49:34.180] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:34.181] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E32 312C 483A 3436 2E30 39.
+[01:49:34.181] Application: "T:22.21,H:46.09" value received.
+[01:49:40.241] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:40.241] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E31 332C 483A 3435 2E38 38.
+[01:49:40.241] Application: "T:22.13,H:45.88" value received.
+[01:49:46.330] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:46.331] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E30 342C 483A 3435 2E38 32.
+[01:49:46.331] Application: "T:22.04,H:45.82" value received.
+[01:49:52.420] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:52.421] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3232 2E30 322C 483A 3435 2E37 39.
+[01:49:52.421] Application: "T:22.02,H:45.79" value received.
+[01:49:58.480] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:49:58.481] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E39 342C 483A 3435 2E38 30.
+[01:49:58.481] Application: "T:21.94,H:45.80" value received.
+[01:50:04.570] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:04.571] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E38 392C 483A 3435 2E38 38.
+[01:50:04.571] Application: "T:21.89,H:45.88" value received.
+[01:50:10.630] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:10.632] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E38 332C 483A 3435 2E38 38.
+[01:50:10.632] Application: "T:21.83,H:45.88" value received.
+[01:50:16.082] Verbose: Reading Descriptor Client Characteristic Configuration...
+[01:50:16.082] Debug: peripheral.readValue(forDescriptor: 2902)
+[01:50:16.120] Debug: [Callback] peripheral(peripheral, didUpdateValueForDescriptor: 2902, error: nil)
+[01:50:16.720] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:16.722] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E37 382C 483A 3435 2E39 31.
+[01:50:16.722] Application: "T:21.78,H:45.91" value received.
+[01:50:17.013] Verbose: Reading Descriptor Client Characteristic Configuration...
+[01:50:17.013] Debug: peripheral.readValue(forDescriptor: 2902)
+[01:50:17.050] Debug: [Callback] peripheral(peripheral, didUpdateValueForDescriptor: 2902, error: nil)
+[01:50:19.877] Verbose: Reading Descriptor Client Characteristic Configuration...
+[01:50:19.877] Debug: peripheral.readValue(forDescriptor: 2902)
+[01:50:19.930] Debug: [Callback] peripheral(peripheral, didUpdateValueForDescriptor: 2902, error: nil)
+[01:50:22.781] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:22.782] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E37 332C 483A 3435 2E39 39.
+[01:50:22.782] Application: "T:21.73,H:45.99" value received.
+[01:50:28.870] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:28.871] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E36 382C 483A 3436 2E30 37.
+[01:50:28.871] Application: "T:21.68,H:46.07" value received.
+[01:50:34.931] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:34.931] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E36 362C 483A 3436 2E31 32.
+[01:50:34.931] Application: "T:21.66,H:46.12" value received.
+[01:50:41.050] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:41.052] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E36 302C 483A 3436 2E31 39.
+[01:50:41.052] Application: "T:21.60,H:46.19" value received.
+[01:50:47.110] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:47.110] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E35 362C 483A 3436 2E32 37.
+[01:50:47.110] Application: "T:21.56,H:46.27" value received.
+[01:50:53.171] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:53.172] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E35 312C 483A 3436 2E33 37.
+[01:50:53.172] Application: "T:21.51,H:46.37" value received.
+[01:50:59.260] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:50:59.261] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E34 382C 483A 3436 2E33 38.
+[01:50:59.261] Application: "T:21.48,H:46.38" value received.
+[01:51:05.320] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:51:05.321] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E34 332C 483A 3436 2E34 35.
+[01:51:05.321] Application: "T:21.43,H:46.45" value received.
+[01:51:11.410] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:51:11.411] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E34 302C 483A 3436 2E36 31.
+[01:51:11.411] Application: "T:21.40,H:46.61" value received.
+[01:51:17.470] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:51:17.471] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E33 352C 483A 3436 2E36 37.
+[01:51:17.471] Application: "T:21.35,H:46.67" value received.
+[01:51:23.560] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:51:23.561] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E33 342C 483A 3436 2E36 35.
+[01:51:23.561] Application: "T:21.34,H:46.65" value received.
+[01:51:29.620] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:51:29.621] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E33 302C 483A 3436 2E37 30.
+[01:51:29.621] Application: "T:21.30,H:46.70" value received.
+[01:51:35.710] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:51:35.711] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E32 362C 483A 3436 2E37 32.
+[01:51:35.711] Application: "T:21.26,H:46.72" value received.
+[01:51:41.800] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:51:41.801] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E32 342C 483A 3436 2E37 37.
+[01:51:41.801] Application: "T:21.24,H:46.77" value received.
+[01:51:47.860] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:51:47.861] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E32 322C 483A 3436 2E37 39.
+[01:51:47.861] Application: "T:21.22,H:46.79" value received.
+[01:51:53.950] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:51:53.951] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 382C 483A 3436 2E38 32.
+[01:51:53.951] Application: "T:21.18,H:46.82" value received.
+[01:52:00.010] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:00.011] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 372C 483A 3436 2E39 30.
+[01:52:00.011] Application: "T:21.17,H:46.90" value received.
+[01:52:06.100] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:06.101] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E31 332C 483A 3436 2E39 34.
+[01:52:06.101] Application: "T:21.13,H:46.94" value received.
+[01:52:12.160] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:12.161] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E30 392C 483A 3437 2E30 31.
+[01:52:12.161] Application: "T:21.09,H:47.01" value received.
+[01:52:18.250] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:18.251] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E30 382C 483A 3437 2E30 32.
+[01:52:18.251] Application: "T:21.08,H:47.02" value received.
+[01:52:24.340] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:24.341] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E30 362C 483A 3437 2E31 36.
+[01:52:24.341] Application: "T:21.06,H:47.16" value received.
+[01:52:30.400] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:30.401] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E30 332C 483A 3437 2E31 34.
+[01:52:30.401] Application: "T:21.03,H:47.14" value received.
+[01:52:36.490] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:36.491] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3231 2E30 312C 483A 3437 2E32 32.
+[01:52:36.491] Application: "T:21.01,H:47.22" value received.
+[01:52:42.550] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:42.551] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E39 392C 483A 3437 2E32 39.
+[01:52:42.551] Application: "T:20.99,H:47.29" value received.
+[01:52:48.640] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:48.640] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E39 382C 483A 3437 2E33 31.
+[01:52:48.640] Application: "T:20.98,H:47.31" value received.
+[01:52:54.700] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:52:54.700] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E39 362C 483A 3437 2E33 32.
+[01:52:54.700] Application: "T:20.96,H:47.32" value received.
+[01:53:00.790] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:00.790] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E39 332C 483A 3437 2E33 37.
+[01:53:00.791] Application: "T:20.93,H:47.37" value received.
+[01:53:06.879] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:06.880] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E39 312C 483A 3437 2E34 31.
+[01:53:06.880] Application: "T:20.91,H:47.41" value received.
+[01:53:12.939] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:12.940] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E39 302C 483A 3437 2E34 34.
+[01:53:12.940] Application: "T:20.90,H:47.44" value received.
+[01:53:19.029] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:19.030] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E38 362C 483A 3437 2E34 35.
+[01:53:19.030] Application: "T:20.86,H:47.45" value received.
+[01:53:25.089] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:25.090] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E38 362C 483A 3437 2E35 33.
+[01:53:25.090] Application: "T:20.86,H:47.53" value received.
+[01:53:31.179] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:31.180] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E38 332C 483A 3437 2E35 38.
+[01:53:31.180] Application: "T:20.83,H:47.58" value received.
+[01:53:37.239] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:37.240] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E38 342C 483A 3437 2E36 34.
+[01:53:37.240] Application: "T:20.84,H:47.64" value received.
+[01:53:43.329] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:43.330] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E38 302C 483A 3437 2E37 32.
+[01:53:43.330] Application: "T:20.80,H:47.72" value received.
+[01:53:49.389] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:49.390] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E37 392C 483A 3437 2E37 34.
+[01:53:49.390] Application: "T:20.79,H:47.74" value received.
+[01:53:55.479] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:53:55.480] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E37 362C 483A 3437 2E37 34.
+[01:53:55.480] Application: "T:20.76,H:47.74" value received.
+[01:54:01.569] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:01.570] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E37 362C 483A 3437 2E38 33.
+[01:54:01.570] Application: "T:20.76,H:47.83" value received.
+[01:54:07.629] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:07.629] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E37 332C 483A 3437 2E38 35.
+[01:54:07.629] Application: "T:20.73,H:47.85" value received.
+[01:54:13.719] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:13.720] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E37 332C 483A 3437 2E39 35.
+[01:54:13.720] Application: "T:20.73,H:47.95" value received.
+[01:54:19.779] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:19.780] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E37 302C 483A 3437 2E39 34.
+[01:54:19.780] Application: "T:20.70,H:47.94" value received.
+[01:54:25.869] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:25.870] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 392C 483A 3437 2E39 39.
+[01:54:25.870] Application: "T:20.69,H:47.99" value received.
+[01:54:31.929] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:31.930] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 392C 483A 3438 2E30 33.
+[01:54:31.930] Application: "T:20.69,H:48.03" value received.
+[01:54:38.019] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:38.020] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 392C 483A 3438 2E31 30.
+[01:54:38.020] Application: "T:20.69,H:48.10" value received.
+[01:54:44.139] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:44.140] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 372C 483A 3438 2E31 35.
+[01:54:44.140] Application: "T:20.67,H:48.15" value received.
+[01:54:50.169] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:50.169] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 352C 483A 3438 2E31 36.
+[01:54:50.169] Application: "T:20.65,H:48.16" value received.
+[01:54:56.289] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:54:56.290] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 362C 483A 3438 2E31 38.
+[01:54:56.290] Application: "T:20.66,H:48.18" value received.
+[01:55:02.349] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:55:02.350] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 352C 483A 3438 2E32 30.
+[01:55:02.350] Application: "T:20.65,H:48.20" value received.
+[01:55:08.409] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:55:08.410] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 342C 483A 3438 2E33 33.
+[01:55:08.410] Application: "T:20.64,H:48.33" value received.
+[01:55:14.469] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:55:14.470] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 332C 483A 3438 2E35 32.
+[01:55:14.470] Application: "T:20.63,H:48.52" value received.
+[01:55:20.559] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:55:20.559] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 372C 483A 3438 2E36 31.
+[01:55:20.559] Application: "T:20.67,H:48.61" value received.
+[01:55:26.619] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:55:26.619] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 352C 483A 3438 2E37 33.
+[01:55:26.619] Application: "T:20.65,H:48.73" value received.
+[01:55:32.709] Debug: [Callback] peripheral(peripheral, didUpdateValueForCharacteristic: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:55:32.710] Normal: Updated Value of Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8 to 543A 3230 2E36 382C 483A 3439 2E30 35.
+[01:55:32.710] Application: "T:20.68,H:49.05" value received.
+[01:55:33.891] Debug: [Callback] centralManager(central, didDisconnectPeripheral: peripheral, error: The connection has timed out unexpectedly.)
+[01:55:33.891] Normal: Disconnected.
+[01:57:13.646] Verbose: Connecting...
+[01:57:13.646] Debug: cbCentralManager.connect()
+[01:57:14.292] Debug: [Callback] centralManager(central, didConnect: peripheral)
+[01:57:14.292] Normal: Connected.
+[01:57:14.292] Verbose: Discovering Services...
+[01:57:14.292] Debug: peripheral.discoverServices(nil)
+[01:57:14.708] Debug: [Callback] peripheral(peripheral, didDiscoverServices: nil)
+[01:57:14.709] Verbose: Discovering Included Services for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:57:14.709] Debug: peripheral.discoverIncludedServices(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:57:14.709] Normal: Discovered 4FAFC201-1FB5-459E-8FCC-C5C9C331914B Services.
+[01:57:14.709] Verbose: Discovering Characteristics for 4FAFC201-1FB5-459E-8FCC-C5C9C331914B...
+[01:57:14.709] Debug: peripheral.discoverCharacteristics(nil, for: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B)
+[01:57:14.768] Debug: [Callback] peripheral(peripheral, didDiscoverIncludedServicesFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:57:14.768] Normal: Service Discovery returned nil Services.
+[01:57:14.888] Debug: [Callback] peripheral(peripheral, didDiscoverCharacteristicsFor: 4FAFC201-1FB5-459E-8FCC-C5C9C331914B, error: nil)
+[01:57:14.889] Verbose: Discovering Descriptors for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8...
+[01:57:14.889] Debug: peripheral.discoverDescriptors(for: BEB5483E-36E1-4688-B7F5-EA07361B26A8)
+[01:57:14.890] Normal: Discovered BEB5483E-36E1-4688-B7F5-EA07361B26A8 Characteristics for Service 4FAFC201-1FB5-459E-8FCC-C5C9C331914B.
+[01:57:15.008] Debug: [Callback] peripheral(peripheral, didDiscoverDescriptorsFor: BEB5483E-36E1-4688-B7F5-EA07361B26A8, error: nil)
+[01:57:15.010] Normal: Discovered Client Characteristic Configuration Descriptors for Characteristic BEB5483E-36E1-4688-B7F5-EA07361B26A8

@@ -1,0 +1,180 @@
+FQBN: esp32:esp32:XIAO_ESP32S3
+Using board 'XIAO_ESP32S3' from platform in folder: /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12
+Using core 'esp32' from platform in folder: /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12
+
+/usr/bin/env bash -c "[ ! -f \"/Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12\"/tools/partitions/default_8MB.csv ] || cp -f \"/Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12\"/tools/partitions/default_8MB.csv \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/partitions.csv"
+/usr/bin/env bash -c "[ ! -f \"/Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/variants/XIAO_ESP32S3\"/partitions.csv ] || cp -f \"/Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/variants/XIAO_ESP32S3\"/partitions.csv \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/partitions.csv"
+/usr/bin/env bash -c "[ ! -f \"/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/08_Submission Task 3/Wio_SX1262_XIAO_ESP32S3_code_package_20241025\"/partitions.csv ] || cp -f \"/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/08_Submission Task 3/Wio_SX1262_XIAO_ESP32S3_code_package_20241025\"/partitions.csv \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/partitions.csv"
+/usr/bin/env bash -c "[ -f \"/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/08_Submission Task 3/Wio_SX1262_XIAO_ESP32S3_code_package_20241025\"/bootloader.bin ] && cp -f \"/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/08_Submission Task 3/Wio_SX1262_XIAO_ESP32S3_code_package_20241025\"/bootloader.bin \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.bootloader.bin || ( [ -f \"/Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/variants/XIAO_ESP32S3\"/bootloader.bin ] && cp \"/Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/variants/XIAO_ESP32S3\"/bootloader.bin \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.bootloader.bin || \"/Users/qw13/Library/Arduino15/packages/esp32/tools/esptool_py/5.3.1\"/esptool --chip esp32s3 elf2image --flash-mode dio --flash-freq 80m --flash-size 8MB -o \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.bootloader.bin \"/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12\"/bin/bootloader_qio_80m.elf )"
+esptool v5.3.1
+Creating ESP32-S3 image...
+Merged 2 ELF sections.
+Successfully created ESP32-S3 image.
+/usr/bin/env bash -c "[ ! -f \"/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/08_Submission Task 3/Wio_SX1262_XIAO_ESP32S3_code_package_20241025\"/build_opt.h ] || cp -f \"/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/08_Submission Task 3/Wio_SX1262_XIAO_ESP32S3_code_package_20241025\"/build_opt.h \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/build_opt.h"
+/usr/bin/env bash -c "[ -f \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/build_opt.h ] || : > \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/build_opt.h"
+/usr/bin/env bash -c ": > '/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/file_opts'"
+/usr/bin/env bash -c "cp -f \"/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12\"/sdkconfig \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/sdkconfig"
+Detecting libraries used...
+Using cached library dependencies for file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/sketch/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.cpp.merged
+Alternatives for RadioLib.h: [RadioLib@6.6.0]
+ResolveLibrary(RadioLib.h)
+  -> candidates: [RadioLib@6.6.0]
+Alternatives for SPI.h: [SPI@3.3.12]
+ResolveLibrary(SPI.h)
+  -> candidates: [SPI@3.3.12]
+Alternatives for EEPROM.h: [EEPROM@3.3.12]
+ResolveLibrary(EEPROM.h)
+  -> candidates: [EEPROM@3.3.12]
+Alternatives for Wire.h: [Wire@3.3.12]
+ResolveLibrary(Wire.h)
+  -> candidates: [Wire@3.3.12]
+Using cached library dependencies for file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/sketch/DHT.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/ArduinoHal.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/Hal.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/Module.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/CC1101/CC1101.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/LLCC68/LLCC68.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/LR11x0/LR1110.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/LR11x0/LR1120.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/LR11x0/LR1121.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/LR11x0/LR11x0.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/RF69/RF69.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX123x/SX1231.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX123x/SX1233.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX126x/STM32WLx.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX126x/STM32WLx_Module.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX126x/SX1261.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX126x/SX1262.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX126x/SX1268.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX126x/SX126x.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX127x/SX1272.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX127x/SX1273.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX127x/SX1276.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX127x/SX1277.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX127x/SX1278.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX127x/SX1279.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX127x/SX127x.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX128x/SX1280.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX128x/SX1281.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX128x/SX1282.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/SX128x/SX128x.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/Si443x/Si4430.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/Si443x/Si4431.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/Si443x/Si4432.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/Si443x/Si443x.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/modules/nRF24/nRF24.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/AFSK/AFSK.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/APRS/APRS.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/AX25/AX25.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/BellModem/BellModem.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/ExternalRadio/ExternalRadio.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/FSK4/FSK4.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/Hellschreiber/Hellschreiber.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/LoRaWAN/LoRaWAN.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/LoRaWAN/LoRaWANBands.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/Morse/Morse.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/Pager/Pager.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/PhysicalLayer/PhysicalLayer.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/Print/ITA2String.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/Print/Print.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/RTTY/RTTY.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/protocols/SSTV/SSTV.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/utils/CRC.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/utils/Cryptography.cpp
+Using cached library dependencies for file: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib/src/utils/FEC.cpp
+Using cached library dependencies for file: /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/SPI/src/SPI.cpp
+Using cached library dependencies for file: /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/EEPROM/src/EEPROM.cpp
+Using cached library dependencies for file: /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/Wire/src/Wire.cpp
+Generating function prototypes...
+Using cached sketch with function prototypes.
+Compiling sketch...
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/sketch/DHT.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/sketch/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.cpp.o
+Compiling libraries...
+Compiling library "RadioLib"
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/Hal.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX123x/SX1233.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/RF69/RF69.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/ArduinoHal.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/Module.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LLCC68/LLCC68.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/CC1101/CC1101.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LR11x0/LR11x0.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LR11x0/LR1121.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LR11x0/LR1110.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LR11x0/LR1120.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX123x/SX1231.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/STM32WLx.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/SX1268.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/STM32WLx_Module.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/SX1261.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/SX126x.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/SX1262.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1278.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1272.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1276.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1277.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX128x/SX1280.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1279.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/Si443x/Si4431.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1273.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX127x.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX128x/SX1281.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/Si443x/Si4430.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX128x/SX1282.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX128x/SX128x.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/AX25/AX25.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/Si443x/Si443x.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Hellschreiber/Hellschreiber.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/AFSK/AFSK.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/Si443x/Si4432.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/LoRaWAN/LoRaWANBands.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/nRF24/nRF24.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/APRS/APRS.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/ExternalRadio/ExternalRadio.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Morse/Morse.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/FSK4/FSK4.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/BellModem/BellModem.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/LoRaWAN/LoRaWAN.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Print/ITA2String.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Print/Print.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Pager/Pager.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/utils/CRC.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/PhysicalLayer/PhysicalLayer.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/SSTV/SSTV.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/RTTY/RTTY.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/utils/Cryptography.cpp.o
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/utils/FEC.cpp.o
+Compiling library "SPI"
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/SPI/SPI.cpp.o
+Compiling library "EEPROM"
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/EEPROM/EEPROM.cpp.o
+Compiling library "Wire"
+Using previously compiled file: /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/Wire/Wire.cpp.o
+Compiling core...
+/usr/bin/env bash -c "echo -DARDUINO_CORE_BUILD > '/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/file_opts'"
+Using precompiled core: /Users/qw13/Library/Caches/arduino/cores/f0d051ec7365b47d5d1ebb7c410014ff/core.a
+/usr/bin/env bash -c ": > '/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/file_opts'"
+Linking everything together...
+/Users/qw13/Library/Arduino15/packages/esp32/tools/esp-x32/2601/bin/xtensa-esp32s3-elf-g++ -Wl,--Map=/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.map -L/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12/lib -L/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12/ld -L/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12/qio_qspi -Wl,--wrap=esp_panic_handler -Wl,--wrap=esp_bt_mem_release -Wl,--wrap=esp_bt_controller_mem_release -Wl,--wrap=_ZN4chip11DeviceLayer8Internal10ESP32Utils13InitWiFiStackEv -Wl,--wrap=_Z21esp_matter_mem_callocjj -Wl,--wrap=_Z22esp_matter_mem_reallocPvj -Wl,--wrap=_Z19esp_matter_mem_freePv @/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12/flags/ld_flags @/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12/flags/ld_scripts -Wl,--start-group /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/sketch/DHT.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/sketch/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/ArduinoHal.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/Hal.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/Module.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/CC1101/CC1101.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LLCC68/LLCC68.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LR11x0/LR1110.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LR11x0/LR1120.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LR11x0/LR1121.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/LR11x0/LR11x0.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/RF69/RF69.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX123x/SX1231.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX123x/SX1233.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/STM32WLx.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/STM32WLx_Module.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/SX1261.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/SX1262.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/SX1268.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX126x/SX126x.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1272.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1273.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1276.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1277.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1278.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX1279.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX127x/SX127x.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX128x/SX1280.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX128x/SX1281.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX128x/SX1282.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/SX128x/SX128x.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/Si443x/Si4430.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/Si443x/Si4431.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/Si443x/Si4432.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/Si443x/Si443x.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/modules/nRF24/nRF24.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/AFSK/AFSK.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/APRS/APRS.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/AX25/AX25.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/BellModem/BellModem.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/ExternalRadio/ExternalRadio.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/FSK4/FSK4.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Hellschreiber/Hellschreiber.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/LoRaWAN/LoRaWAN.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/LoRaWAN/LoRaWANBands.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Morse/Morse.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Pager/Pager.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/PhysicalLayer/PhysicalLayer.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Print/ITA2String.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/Print/Print.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/RTTY/RTTY.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/protocols/SSTV/SSTV.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/utils/CRC.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/utils/Cryptography.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/RadioLib/utils/FEC.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/SPI/SPI.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/EEPROM/EEPROM.cpp.o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/libraries/Wire/Wire.cpp.o /Users/qw13/Library/Caches/arduino/cores/f0d051ec7365b47d5d1ebb7c410014ff/core.a @/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12/flags/ld_libs -Wl,--end-group -Wl,-EL -o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.elf
+/Users/qw13/Library/Arduino15/packages/esp32/tools/esptool_py/5.3.1/esptool --chip esp32s3 elf2image --flash-mode dio --flash-freq 80m --flash-size 8MB --elf-sha256-offset 0xb0 -o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.bin /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.elf
+esptool v5.3.1
+Creating ESP32-S3 image...
+Merged 3 ELF sections.
+Successfully created ESP32-S3 image.
+python3 /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/tools/gen_esp32part.py -q /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/partitions.csv /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.partitions.bin
+/usr/bin/env bash -c "[ ! -d \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/libraries/Insights ] || python3 \"/Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12\"/tools/gen_insights_package.py /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14 Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino \"/Users/qw13/Documents/01_University/WS2026/IOT/LAB/2_IoT Labs/08_Submission Task 3/Wio_SX1262_XIAO_ESP32S3_code_package_20241025\""
+/usr/bin/env bash -c "[ ! -d \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/libraries/ESP_SR ] || [ ! -f \"/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12\"/esp_sr/srmodels.bin ] || cp -f \"/Users/qw13/Library/Arduino15/packages/esp32/tools/esp32s3-libs/3.3.12\"/esp_sr/srmodels.bin \"/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14\"/srmodels.bin"
+/Users/qw13/Library/Arduino15/packages/esp32/tools/esptool_py/5.3.1/esptool --chip esp32s3 merge-bin -o /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.merged.bin --pad-to-size 8MB --flash-mode keep --flash-freq keep --flash-size keep 0x0 /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.bootloader.bin 0x8000 /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.partitions.bin 0xe000 /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/tools/partitions/boot_app0.bin 0x10000 /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.bin
+esptool v5.3.1
+Wrote 0x800000 bytes to file '/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.merged.bin', ready to flash to offset 0x0.
+/usr/bin/env bash -c "echo '--flash-mode dio --flash-freq 80m --flash-size 8MB'>'/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/flash_args'&& echo '0x0 Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.bootloader.bin'>> '/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/flash_args'&& echo '0x8000 Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.partitions.bin'>> '/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/flash_args'&& echo '0xe000 boot_app0.bin'>> '/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/flash_args'&& echo '0x10000 Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.bin'>> '/Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/flash_args'"
+/bin/cp -f /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/tools/partitions/boot_app0.bin /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/boot_app0.bin
+Using library RadioLib at version 6.6.0 in folder: /Users/qw13/Documents/01_University/WS2026/IOT/LAB/libraries/RadioLib 
+Using library SPI at version 3.3.12 in folder: /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/SPI 
+Using library EEPROM at version 3.3.12 in folder: /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/EEPROM 
+Using library Wire at version 3.3.12 in folder: /Users/qw13/Library/Arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/Wire 
+/Users/qw13/Library/Arduino15/packages/esp32/tools/esp-x32/2601/bin/xtensa-esp32s3-elf-size -A /Users/qw13/Library/Caches/arduino/sketches/5CC4B66269EB9DB2369D76A6472B4F14/Wio_SX1262_XIAO_ESP32S3_code_package_20241025.ino.elf
+Sketch uses 354416 bytes (10%) of program storage space. Maximum is 3342336 bytes.
+Global variables use 26544 bytes (8%) of dynamic memory, leaving 301136 bytes for local variables. Maximum is 327680 bytes.
+

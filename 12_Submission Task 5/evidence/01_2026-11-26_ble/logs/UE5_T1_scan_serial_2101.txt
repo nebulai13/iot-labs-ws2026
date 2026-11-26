@@ -1,0 +1,49 @@
+Scanning...
+Advertised Device: Name: , Address: 1d:ad:8c:52:db:5b, manufacturer data: 0600010920228d739b4bf6e9e33767ca3fa5adac0b95370478cd2d6fb9, rssi: -83 
+Devices found: 9
+Scan done!
+Devices found: 6
+Scan done!
+Devices found: 7
+Scan done!
+Advertised Device: Name: , Address: 0f:c0:cb:18:c8:80, manufacturer data: 060001092022250988dbfc7909502d91e17490f78edca45245f40e710d, rssi: -78 
+Advertised Device: Name: , Address: 1d:ad:8c:52:db:5b, manufacturer data: 0600010920228d739b4bf6e9e33767ca3fa5adac0b95370478cd2d6fb9, rssi: -84 
+Advertised Device: Name: , Address: 63:8e:2a:e7:d9:e9, manufacturer data: 4c001006011d6b93c728, txPower: 17, rssi: -91 
+Advertised Device: Name: JBL PartyBox Stage 320, Address: 53:ef:f7:32:f2:04, txPower: -4, rssi: -69, serviceData: ��v��0q%Ј!�j 
+Advertised Device: Name: , Address: 64:48:e4:43:fe:6a, manufacturer data: 4c001007331f40ac6dd728, txPower: 0, rssi: -39 
+Advertised Device: Name: JBL PartyBox Stage 320, Address: 79:1d:84:0f:f1:78, manufacturer data: cb0edd2001d3e4000038040000505e5c4fe9b100410000000000, txPower: -4, rssi: -69 
+Advertised Device: Name: , Address: 4c:4d:1e:78:4e:3a, manufacturer data: 4c000908130ac0a8b2391b58160800d9fa3353517503, rssi: -57 
+Advertised Device: Name: , Address: 56:c7:99:eb:b6:50, manufacturer data: 4c0010064a1db97bc348, txPower: 12, rssi: -55 
+Advertised Device: Name: , Address: 55:c6:24:15:7d:06, manufacturer data: 4c0010064a1db97bc348, txPower: 12, rssi: -52 
+Advertised Device: Name: , Address: 6e:f4:bf:31:98:73, manufacturer data: 4c00160800c162e82d38fd88, rssi: -40 
+Advertised Device: Name: , Address: db:0c:c6:5b:5a:e9, manufacturer data: 4c0012020000, rssi: -42 
+Advertised Device: Name: , Address: f1:54:da:47:53:7a, manufacturer data: 4c0012020001, rssi: -55 
+Advertised Device: Name: , Address: f4:3d:04:ae:12:42, manufacturer data: 4c0012020000, rssi: -89 
+Advertised Device: Name: , Address: d1:1e:e5:37:48:3c, manufacturer data: 4c0012020001, rssi: -93 
+Advertised Device: Name: , Address: da:9f:ef:46:cd:0f, manufacturer data: 4c0012020003, rssi: -100 
+Advertised Device: Name: , Address: 44:cb:8b:5a:d6:2a, rssi: -98 
+Advertised Device: Name: , Address: 7f:5a:d6:35:7f:be, manufacturer data: 4c000719010a2004099000118417ac69426d4470e9691c70e1ca012d38, rssi: -97 
+Advertised Device: Name: , Address: cc:33:0b:ce:86:48, manufacturer data: 4c0012023401, rssi: -96 
+Advertised Device: Name: D2J194202775, Address: f8:30:02:3f:4a:9e, serviceUUID: 0000fe79-0000-1000-8000-00805f9b34fb, rssi: -100 
+Devices found: 19
+Scan done!
+Advertised Device: Name: , Address: 1d:ad:8c:52:db:5b, manufacturer data: 0600010920228d739b4bf6e9e33767ca3fa5adac0b95370478cd2d6fb9, rssi: -82 
+Advertised Device: Name: , Address: 0f:c0:cb:18:c8:80, manufacturer data: 060001092022250988dbfc7909502d91e17490f78edca45245f40e710d, rssi: -78 
+Advertised Device: Name: , Address: 63:8e:2a:e7:d9:e9, manufacturer data: 4c001006011d6b93c728, txPower: 17, rssi: -90 
+Advertised Device: Name: , Address: 55:c6:24:15:7d:06, manufacturer data: 4c0010064a1db97bc348, txPower: 12, rssi: -57 
+Advertised Device: Name: , Address: 56:c7:99:eb:b6:50, manufacturer data: 4c0010064a1db97bc348, txPower: 12, rssi: -56 
+Advertised Device: Name: , Address: 4c:4d:1e:78:4e:3a, manufacturer data: 4c000908130ac0a8b2391b58160800d9fa3353517503, rssi: -56 
+Advertised Device: Name: JBL PartyBox Stage 320, Address: 53:ef:f7:32:f2:04, txPower: -4, rssi: -70, serviceData: ��v��0q%Ј!�j 
+Advertised Device: Name: JBL PartyBox Stage 320, Address: 79:1d:84:0f:f1:78, manufacturer data: cb0edd2001d3e4000038040000505e5c4fe9b100410000000000, txPower: -4, rssi: -72 
+Advertised Device: Name: , Address: db:0c:c6:5b:5a:e9, manufacturer data: 4c0012020000, rssi: -41 
+Advertised Device: Name: , Address: 6e:f4:bf:31:98:73, manufacturer data: 4c00160800c162e82d38fd88, rssi: -41 
+Advertised Device: Name: , Address: 64:48:e4:43:fe:6a, manufacturer data: 4c001007331f40ac6dd728, txPower: 0, rssi: -40 
+Advertised Device: Name: , Address: f1:54:da:47:53:7a, manufacturer data: 4c0012020001, rssi: -55 
+Advertised Device: Name: , Address: f4:3d:04:ae:12:42, manufacturer data: 4c0012020000, rssi: -86 
+Advertised Device: Name: , Address: 44:cb:8b:5a:d6:2a, rssi: -96 
+Advertised Device: Name: , Address: d1:1e:e5:37:48:3c, manufacturer data: 4c0012020001, rssi: -98 
+Advertised Device: Name: G-5E79F9, Address: a4:c1:38:fb:39:4c, manufacturer data: 600196204c39fb38020703020000a57201ffff043ee000000000000000, serviceUUID: 00001800-0000-1000-8000-00805f9b34fb, rssi: -98 
+Advertised Device: Name: , Address: 7f:5a:d6:35:7f:be, manufacturer data: 4c000719010a2004099000118417ac69426d4470e9691c70e1ca012d38, rssi: -97 
+Advertised Device: Name: , Address: cc:33:0b:ce:86:48, manufacturer data: 4c0012023401, rssi: -98 
+Devices found: 18
+Scan done!

@@ -1,0 +1,3430 @@
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 17
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 10
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -29 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 12
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 18
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -28 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 2
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -21 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 19
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 8
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 7
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 6
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 5
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 1
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 9
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 4
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 15
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 11
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 14
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -27 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 13
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 3
+Float: 1.20
+Bool: 0
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 44
+Char: THIS IS A CHAR
+Int: 16
+Float: 1.20
+Bool: 0
+

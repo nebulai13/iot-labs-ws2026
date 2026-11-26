@@ -1,0 +1,10 @@
+# old zip snapshots (Archive.zip is >100 MB, over GitHub's limit)
+Archives/
+
+# macOS / Office junk
+.DS_Store
+~$*
+
+# serial logs that contain a Wi-Fi hotspot password in plain text
+08_Submission Task 3/evidence/204/20102617.txt
+08_Submission Task 3/evidence/201/screenlog.0.txt

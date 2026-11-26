@@ -1,0 +1,72 @@
+{
+    "schemaVersion": 1,
+    "exportedAt": "2026-10-19T18:25:21.462Z",
+    "myNodeNum": 69955780,
+    "nodes": [
+        {
+            "num": 69955780,
+            "id": "!042b70c4",
+            "longName": "YR2",
+            "shortName": "YR2",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "Xhh39ftnobuHDCDiUYmofSPnUnwQx9F3XCXfSZdQaTI=",
+            "lastHeard": 1792434269,
+            "isFavorite": true,
+            "position": {
+                "latitude": 48.1584721,
+                "longitude": 16.3822604,
+                "altitude": 236,
+                "locationSource": "LOC_EXTERNAL"
+            },
+            "deviceMetrics": {
+                "batteryLevel": 101,
+                "voltage": 6.32,
+                "channelUtilization": 0.0,
+                "airUtilTx": 0.025750002,
+                "uptimeSeconds": 186
+            },
+            "metadata": {
+                "firmwareVersion": "2.7.26.54e0d8d",
+                "deviceStateVersion": 24,
+                "canShutdown": true,
+                "hasWifi": true,
+                "hasBluetooth": true,
+                "role": "CLIENT",
+                "positionFlags": 811,
+                "hwModel": "SEEED_XIAO_S3",
+                "hasPKC": true,
+                "excludedModules": 1280
+            }
+        },
+        {
+            "num": 69955676,
+            "id": "!042b705c",
+            "longName": "Meshtastic 705c",
+            "shortName": "705c",
+            "role": "CLIENT",
+            "lastHeard": 1791366645,
+            "snr": 7.0,
+            "rssi": -17,
+            "hopsAway": 0,
+            "lastTransport": "TRANSPORT_LORA",
+            "environmentMetrics": {
+                "temperature": 26.576805,
+                "relativeHumidity": 38.0208
+            }
+        },
+        {
+            "num": 2821469365,
+            "id": "!a82c34b5",
+            "longName": "Kat's Meshtastic 7210",
+            "shortName": "Kat",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "JHN2QQ6CB/uuhufhMGPkA6tNxDbnfwsfv8NN2XSd73A=",
+            "manuallyVerified": true,
+            "isFavorite": true
+        }
+    ]
+}

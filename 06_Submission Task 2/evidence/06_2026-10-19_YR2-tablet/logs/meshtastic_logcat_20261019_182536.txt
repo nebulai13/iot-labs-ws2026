@@ -1,0 +1,25 @@
+
+===== App Logcat =====
+--------- beginning of system
+10-19 20:07:22.788 I/DisplayManager(17572): Choreographer implicitly registered for the refresh rate.
+--------- beginning of main
+10-19 20:24:51.989 I/ImeTracker(17572): com.geeksville.mesh:ed0c47e9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-19 20:24:56.799 I/ImeTracker(17572): com.geeksville.mesh:86679f0c: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-19 20:25:00.870 W/        (17572): DeviceHardwareRepository: network refresh failed
+10-19 20:25:00.870 W/        (17572): FirmwareReleaseRepository: network refresh failed
+10-19 20:25:17.899 I/        (17572): Starting MeshService (trigger=UserInterface, appInForeground=true)
+10-19 20:25:17.930 I/        (17572): MeshService: selected device ready (...:C5), staying foreground
+10-19 20:25:17.973 I/ImeTracker(17572): com.geeksville.mesh:5cb8933f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-19 20:25:18.235 I/geeksville.mesh(17572): Background young concurrent mark compact GC freed 3712KB AllocSpace bytes, 10(220KB) LOS objects, 27% free, 25MB/35MB, paused 334us,6.019ms total 68.514ms
+10-19 20:25:21.338 I/        (17572): Starting MeshService (trigger=UserInterface, appInForeground=true)
+10-19 20:25:21.379 I/        (17572): MeshService: selected device ready (...:C5), staying foreground
+10-19 20:25:21.422 I/ImeTracker(17572): com.geeksville.mesh:cb3ccaa5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-19 20:25:21.549 I/geeksville.mesh(17572): Background concurrent mark compact GC freed 13MB AllocSpace bytes, 10(220KB) LOS objects, 49% free, 20MB/40MB, paused 251us,2.685ms total 100.652ms
+10-19 20:25:24.680 I/        (17572): Starting MeshService (trigger=UserInterface, appInForeground=true)
+10-19 20:25:24.709 I/        (17572): MeshService: selected device ready (...:C5), staying foreground
+10-19 20:25:24.740 I/ImeTracker(17572): com.geeksville.mesh:a7de2b17: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+10-19 20:25:24.991 I/geeksville.mesh(17572): Background young concurrent mark compact GC freed 4968KB AllocSpace bytes, 0(0B) LOS objects, 28% free, 25MB/35MB, paused 1.407ms,5.260ms total 74.613ms
+10-19 20:25:27.069 W/        (17572): FirmwareReleaseRepository: network refresh failed
+10-19 20:25:30.095 I/geeksville.mesh(17572): Background young concurrent mark compact GC freed 18MB AllocSpace bytes, 0(0B) LOS objects, 32% free, 31MB/46MB, paused 398us,5.923ms total 65.156ms
+10-19 20:25:30.365 I/geeksville.mesh(17572): Background concurrent mark compact GC freed 26MB AllocSpace bytes, 1(164KB) LOS objects, 38% free, 38MB/62MB, paused 481us,2.962ms total 114.568ms
+

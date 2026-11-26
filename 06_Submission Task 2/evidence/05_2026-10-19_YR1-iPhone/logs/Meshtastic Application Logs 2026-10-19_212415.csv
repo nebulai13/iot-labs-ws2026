@@ -1,0 +1,28 @@
+Process, Category, Level, Message, Timestamp
+Meshtastic, 🍏 Services, ℹ️ Info, Device configuration export succeeded., 19.10.2026 20:23
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 Tell client we have new packets 44, 19.10.2026 20:22
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send packet to phone, 19.10.2026 20:22
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: soil_temperature=0.000000 soil_moisture=0, 19.10.2026 20:22
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: radiation=0.000000µR/h, 19.10.2026 20:22
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: wind speed=0.000000m/s direction=0 degrees weight=0.000000kg, 19.10.2026 20:22
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: voltage=0.000000 IAQ=0 distance=0.000000 lux=0.000000, 19.10.2026 20:22
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [EnvironmentTelemetry] Send: barometric_pressure=0.000000 current=0.000000 gas_resistance=0.000000 relative_humidity=38.947201 temperature=21.387291, 19.10.2026 20:22
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 Tell client we have new packets 43, 19.10.2026 20:22
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [DeviceTelemetry] Send packet to phone, 19.10.2026 20:22
+Meshtastic, 📟 Radio, ℹ️ Info, 📢 [DeviceTelemetry] Send: air_util_tx=0.101500 channel_utilization=0.000000 battery_level=101 voltage=-0.001000 uptime=1265, 19.10.2026 20:22
+Meshtastic, 🍏 Services, 🚨 Error, maintenanceUf2 API fetch failed or empty — keeping current manifest, 19.10.2026 20:21
+Meshtastic, 🍏 Services, 🚨 Error, Unable to get position data from device GPS to send to node, 19.10.2026 20:21
+Meshtastic, 🍏 Services, 🚨 Error, Device API refresh failed; falling back to the bundled image/link pass: The request timed out., 19.10.2026 20:21
+Meshtastic, 🍏 Services, 🚨 Error, Nightly firmware index unavailable: The request timed out., 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Discovery event stream has been canecelled., 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 33B (limit 512B) type=withResponse, 19.10.2026 20:20
+Meshtastic, 🍏 Services, 🚨 Error, Firmware API request failed; falling back to GitHub releases: The request timed out., 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 4B (limit 512B) type=withResponse, 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 8B (limit 512B) type=withResponse, 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 31B (limit 512B) type=withResponse, 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 4B (limit 512B) type=withResponse, 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write 8B (limit 512B) type=withResponse, 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] Notify state error for FROMRADIO: Error Domain=CBATTErrorDomain Code=6 "The request is not supported." UserInfo={NSLocalizedDescription=The request is not supported.}, 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] ToRadio write limits — withResponse: 512B, withoutResponse: 252B, 19.10.2026 20:20
+Meshtastic, 🚚 Transport, 🚨 Error, 🛜 [BLE] State has transitioned to: poweredOn, 19.10.2026 20:20

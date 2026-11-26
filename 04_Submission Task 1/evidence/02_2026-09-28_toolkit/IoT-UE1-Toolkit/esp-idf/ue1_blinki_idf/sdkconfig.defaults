@@ -1,0 +1,2 @@
+# The XIAO ESP32S3 has 8 MB of flash (ESP-IDF assumes 2 MB unless told otherwise)
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y

@@ -1,0 +1,130 @@
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 8
+x: 9
+y: 7
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 8
+x: 9
+y: 18
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 8
+x: 1
+y: 12
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 8
+x: 6
+y: 13
+
+From ac:a7:04:2b:70:5c, RSSI -26 dBm
+Bytes received: 8
+x: 14
+y: 2
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 8
+x: 11
+y: 9
+
+From ac:a7:04:2b:70:5c, RSSI -25 dBm
+Bytes received: 8
+x: 10
+y: 4
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 8
+x: 15
+y: 10
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 8
+x: 13
+y: 17
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 8
+x: 9
+y: 16
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 8
+x: 8
+y: 14
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 8
+x: 11
+y: 13
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 8
+x: 12
+y: 0
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 8
+x: 2
+y: 9
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 8
+x: 0
+y: 12
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 8
+x: 6
+y: 1
+
+From ac:a7:04:2b:70:5c, RSSI -22 dBm
+Bytes received: 8
+x: 11
+y: 6
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 8
+x: 11
+y: 15
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 8
+x: 3
+y: 1
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 8
+x: 16
+y: 11
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 8
+x: 0
+y: 8
+
+From ac:a7:04:2b:70:5c, RSSI -23 dBm
+Bytes received: 8
+x: 17
+y: 5
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 8
+x: 13
+y: 15
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 8
+x: 12
+y: 15
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 8
+x: 4
+y: 1
+
+From ac:a7:04:2b:70:5c, RSSI -24 dBm
+Bytes received: 8
+x: 4
+y: 18
+

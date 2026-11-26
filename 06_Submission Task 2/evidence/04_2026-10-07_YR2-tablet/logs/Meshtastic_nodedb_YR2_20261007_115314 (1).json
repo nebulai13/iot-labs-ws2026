@@ -1,0 +1,172 @@
+{
+    "schemaVersion": 1,
+    "exportedAt": "2026-10-07T09:53:31.949Z",
+    "myNodeNum": 69955780,
+    "nodes": [
+        {
+            "num": 69955780,
+            "id": "!042b70c4",
+            "longName": "YR2",
+            "shortName": "YR2",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "Xhh39ftnobuHDCDiUYmofSPnUnwQx9F3XCXfSZdQaTI=",
+            "lastHeard": 1791366810,
+            "isFavorite": true,
+            "position": {
+                "latitude": 48.1584542,
+                "longitude": 16.3822497,
+                "altitude": 233,
+                "time": 1791366777,
+                "locationSource": "LOC_EXTERNAL",
+                "groundSpeed": 0,
+                "groundTrack": 0
+            },
+            "deviceMetrics": {
+                "batteryLevel": 101,
+                "voltage": 6.32,
+                "channelUtilization": 0.0,
+                "airUtilTx": 0.016666666,
+                "uptimeSeconds": 126
+            },
+            "metadata": {
+                "firmwareVersion": "2.7.26.54e0d8d",
+                "deviceStateVersion": 24,
+                "canShutdown": true,
+                "hasWifi": true,
+                "hasBluetooth": true,
+                "role": "CLIENT",
+                "positionFlags": 811,
+                "hwModel": "SEEED_XIAO_S3",
+                "hasPKC": true,
+                "excludedModules": 1280
+            }
+        },
+        {
+            "num": 1660550764,
+            "id": "!62f9fe6c",
+            "longName": "Vincent Node 1",
+            "shortName": "VF1",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "o2f2jXOXdN19/WX6uFMSMWlvdC/Gj3+DR+d/SMb3DTQ=",
+            "lastHeard": 1791366674,
+            "hopsAway": 0
+        },
+        {
+            "num": 69955676,
+            "id": "!042b705c",
+            "longName": "Meshtastic 705c",
+            "shortName": "705c",
+            "role": "CLIENT",
+            "lastHeard": 1791366645,
+            "snr": 7.0,
+            "rssi": -17,
+            "hopsAway": 0,
+            "lastTransport": "TRANSPORT_LORA",
+            "environmentMetrics": {
+                "temperature": 26.576805,
+                "relativeHumidity": 38.0208
+            }
+        },
+        {
+            "num": 2715020440,
+            "id": "!a1d3ec98",
+            "longName": "Meshtastic ec98",
+            "shortName": "ec98",
+            "role": "CLIENT",
+            "lastHeard": 1791366607,
+            "snr": 6.0,
+            "rssi": -39,
+            "hopsAway": 0,
+            "lastTransport": "TRANSPORT_LORA",
+            "deviceMetrics": {
+                "batteryLevel": 101,
+                "voltage": 6.314,
+                "channelUtilization": 3.3633332,
+                "airUtilTx": 0.028027777,
+                "uptimeSeconds": 66
+            }
+        },
+        {
+            "num": 1660467464,
+            "id": "!62f8b908",
+            "longName": "Mark Shappert node 2",
+            "shortName": "MKN2",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "asctpWj3I0aK1q3XSmEcm/xlW/Vr+6OkHP5S86APJ1k=",
+            "snr": 5.75,
+            "rssi": -29,
+            "lastTransport": "TRANSPORT_LORA"
+        },
+        {
+            "num": 1660467800,
+            "id": "!62f8ba58",
+            "longName": "BrunoB",
+            "shortName": "BB",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "95ZWpxYfvLchqXURyLNaeRXV7aSfN+vvjzKkSb5Qmkc=",
+            "snr": 6.25,
+            "rssi": -33,
+            "lastTransport": "TRANSPORT_LORA"
+        },
+        {
+            "num": 1660467844,
+            "id": "!62f8ba84",
+            "longName": "Mark Shappert ",
+            "shortName": "MKN1",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "WzEVemqPOiJzA9KVMPIZyq+egsFLgmWwUFzYNo5hL04=",
+            "snr": 6.0,
+            "rssi": -36,
+            "lastTransport": "TRANSPORT_LORA"
+        },
+        {
+            "num": 1660468316,
+            "id": "!62f8bc5c",
+            "longName": "BrunoB2",
+            "shortName": "BB2",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "w9aeA7C+UYM5QwblEGbi/jT0Vj/3FmVjG0Sk4z5leg8=",
+            "snr": 6.5,
+            "rssi": -22,
+            "lastTransport": "TRANSPORT_LORA"
+        },
+        {
+            "num": 1660468496,
+            "id": "!62f8bd10",
+            "longName": "Mert Aydin (c2610475072)",
+            "shortName": "bd10",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "PybIvaVUXLSj2wPF23TILgRxGaJrno+QBOCfy1Spamg=",
+            "snr": 6.0,
+            "rssi": -49,
+            "lastTransport": "TRANSPORT_LORA"
+        },
+        {
+            "num": 2717508516,
+            "id": "!a1f9e3a4",
+            "longName": "MartinBatarilo Node1",
+            "shortName": "MB1",
+            "hwModel": "SEEED_XIAO_S3",
+            "role": "CLIENT",
+            "isUnmessagable": false,
+            "publicKey": "X3Ee0WWAOL/NaxDi5CTYmuqXV5lGUvwVcSM/AvQu9GY=",
+            "snr": 6.25,
+            "rssi": -31,
+            "lastTransport": "TRANSPORT_LORA"
+        }
+    ]
+}
